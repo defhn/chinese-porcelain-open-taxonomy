@@ -54,7 +54,15 @@ python scripts/tariff_mark_dater.py "MADE IN CHINA"
 
 ---
 
-## Citation
+## Citation & Official Repository Mirrors
+
+This open dataset is permanently archived across multiple academic & data repositories:
+
+- **Zenodo (CERN) DOI**: [10.5281/zenodo.25368856](https://doi.org/10.5281/zenodo.25368856)
+- **Kaggle DOI**: [10.34740/kaggle/dsv/24460276](https://doi.org/10.34740/kaggle/dsv/24460276)
+- **Hugging Face DOI**: [10.57967/hf/12548](https://doi.org/10.57967/hf/12548) ([Dataset Page](https://huggingface.co/datasets/gerry168/chinese-porcelain-open-taxonomy))
+- **Figshare DOI**: [10.6084/m9.figshare.35388418](https://doi.org/10.6084/m9.figshare.35388418)
+- **Internet Archive (4-Page Field Guide PDF)**: [archive.org/details/porcelain-code-60s-fake-spotting-field-guide](https://archive.org/details/porcelain-code-60s-fake-spotting-field-guide)
 
 ```bibtex
 @dataset{porcelaincode_open_taxonomy_2026,
