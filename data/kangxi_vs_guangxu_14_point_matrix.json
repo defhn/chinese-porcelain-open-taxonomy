@@ -1,0 +1,135 @@
+{
+  "source": "PorcelainCode.com",
+  "license": "CC-BY-4.0",
+  "version": "1.1.0",
+  "record_count": 14,
+  "interactive_portal": "https://porcelaincode.com",
+  "records": [
+    {
+      "id": "KXGX-01",
+      "dimension_en": "Definition and Historical Context",
+      "dimension_zh": "概念定义与历史背景",
+      "kangxi_1662_1722_traits": "Refers to true period porcelain fired during the Kangxi reign of the Qing dynasty (affectionately known among collectors as \"Lao Kang\" or \"Old Kangxi\"). Representative wares include five-tone blue-and-white (wucai qinghua), imperial falangcai enamels, and Langyao red (langyaohong). These pieces embody the zenith of High Qing porcelain artistry—unpretentious, inherently noble, and free of gimmicks or commercial pandering.",
+      "guangxu_1875_1908_revival_traits": "Refers to Guangxu-period reproductions made in the Kangxi style (conventionally termed \"Xiao Kang\" or \"Lesser Kangxi,\" implying they fall short of true Kangxi pieces in both age and quality). During the 34-year reign of the Guangxu Emperor—a turbulent era marked by internal strife and foreign incursion—an influx of Westerners into China fueled a massive wave of Kangxi-revival porcelain production.",
+      "key_tell": "Resemblance in form, lacking in spirit: \"Lesser Kangxi\" wares merely imitate the outward appearance of true Kangxi porcelain, failing entirely to capture the majestic vitality and artistic depth of the High Qing period.",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-02",
+      "dimension_en": "Blue-and-White Coloration and Water-splitting (Fenshui) Gradation",
+      "dimension_zh": "青花发色与分水层次",
+      "kangxi_1662_1722_traits": "Exemplifies classic \"five-tone blue-and-white\" (wucai qinghua, or \"blue divided into five shades\"), typically utilizing Zhejiang cobalt (Zheliao). Through masterful graded-wash techniques (fenshui), a single cobalt pigment yields richly nuanced tonal gradations and three-dimensional chiaroscuro. The blue is brilliant, vibrant, and refined (even on pieces with deeper tones, such as scholar's object brushpots, the texture remains superb), displaying rhythmic depth, intense saturation at the base of garden rocks, and harmonious \"axe-cut\" texture strokes (fupicun).",
+      "guangxu_1875_1908_revival_traits": "While the underglaze blue can achieve a vivid sapphire hue, it lacks multi-layered tonal transitions (fenshui), resulting in a \"muddy\" or blurred appearance with poor contrast. For instance, a golden pheasant perched on a rock blends into the stone beneath it almost like camouflage, while flanking floral branches and spatial compositions fail to establish rich, alternating gradations of light and dark.",
+      "key_tell": "Assess whether the underglaze blue achieves distinct \"five-tone\" gradations: true Kangxi (Lao Kang) is vibrant with clear chiaroscuro depth, whereas Guangxu revival (Xiao Kang) is sapphire-blue yet visually muddy and flat.",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-03",
+      "dimension_en": "Paste Quality and Base/Foot Characteristics",
+      "dimension_zh": "胎质与底足特征",
+      "kangxi_1662_1722_traits": "Hard, dense paste; fine Kangxi porcelain typically features an \"unctuous glutinous-rice paste\" (nuomitai, smooth and glossy like cooked sticky rice or rice porridge). Bases frequently exhibit a distinct \"rice-broth glaze\" (mitangdi), and classic forms such as brushpots commonly feature a standard \"jade bi-disc base\" (yubidi).",
+      "guangxu_1875_1908_revival_traits": "Coarse, dry paste, often described as \"unpolished brown-rice paste\" (caomitai). Even when the footring is trimmed to mimic a rounded \"loach-back\" (niqiubei) profile, the exposed biscuit completely lacks unctuousness or sheen, and often retains heavy deposits of kiln grit and ash.",
+      "key_tell": "Examine the unctuousness of the paste by sight and touch: true Kangxi features a smooth glutinous-rice paste, rice-broth base, and bi-disc foot; Guangxu revival exhibits a dry, coarse paste with heavy kiln grit, lacking any oily sheen even on rounded footrings.",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-04",
+      "dimension_en": "Vessel Shape and White Glaze Texture",
+      "dimension_zh": "器型与白釉质感",
+      "kangxi_1662_1722_traits": "Crisp, upright, and robust potting throughout; the glaze is thick, unctuous, and warm.",
+      "guangxu_1875_1908_revival_traits": "Potting lacks crispness and structural tension; across large expanses of white ground, the glaze appears thin and meager, feeling dry rather than unctuous to both eye and hand.",
+      "key_tell": "Inspect broad expanses of white glaze for thickness and warmth: Guangxu revival (Xiao Kang) glazes are thin, dry, and lack unctuousness.",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-05",
+      "dimension_en": "Painting Craftsmanship and Motif Details",
+      "dimension_zh": "绘画工艺与纹饰细节",
+      "kangxi_1662_1722_traits": "Meticulous, high-caliber painting: rocks frequently employ \"axe-cut\" texture strokes (fupicun), while florals incorporate fine-line drawing (baimiao). On \"cracked-ice and prunus\" (bingmei) or plum blossom motifs, branches and foliage are tightly composed with relatively small petals and leaves. In \"hundred antiques\" or scholar's accoutrements scenes (qinggongtu—depicting rubbings, Xuande censers, precious vases, scrolls, and altar tables), motifs remain remarkably crisp and legible even when rendered in a freehand (xieyi) style.",
+      "guangxu_1875_1908_revival_traits": "Although the painting strives for representational accuracy and spatial perspective, the brushwork and shading washes are coarse, lacking crisp, independent textural differentiation between adjacent motifs.",
+      "key_tell": "Scrutinize the scale and compactness of prunus petals, the execution of axe-cut rock strokes, and the crispness of scholar's objects.",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-06",
+      "dimension_en": "Reign Mark Inscription Probability",
+      "dimension_zh": "底款落款规律",
+      "kangxi_1662_1722_traits": "Authentic Kangxi-period commercial wares (minyao) and official-commissioned commercial wares (guanda minshao) very rarely bear direct four-character 'Kangxi Nianzhi' or six-character 'Da Qing Kangxi Nianzhi' regular-script (kaishu) reign marks; instead, unmarked bases, jade bi-disc bases (yubidi), hall marks (tangming kuan), and pictorial emblems (huaya kuan) are far more typical.",
+      "guangxu_1875_1908_revival_traits": "Exhibits an extremely high frequency of four-character 'Kangxi Nianzhi' or six-character 'Da Qing Kangxi Nianzhi' reign marks inscribed directly on the base (such as Guangxu-period copies of Kangxi tianqiuping bottle vases).",
+      "key_tell": "Golden rule in the field: Over 85% to 90% of porcelains on the market bearing 'Kangxi Nianzhi' or 'Da Qing Kangxi Nianzhi' reign marks are late Qing Guangxu-period revivals ('Xiao Kang').",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-07",
+      "dimension_en": "Historical Context and Production Purpose",
+      "dimension_zh": "历史背景与烧造目的",
+      "kangxi_1662_1722_traits": "Spanning a 61-year reign (divisible into early, middle, and late stylistic phases), the Kangxi Emperor championed bold innovation and technical mastery. Period porcelains embody the vibrant spirit of an unprecedented Golden Age, characterized by relentless refinement and fresh, brilliant enamels and cobalt tones (even export-oriented forms like huagu beaker vases maintain uncompromising tonal depth and superior paste and glaze).",
+      "guangxu_1875_1908_revival_traits": "During the Guangxu Emperor's 34-year reign—an era fraught with domestic turmoil, foreign encroachment, and dynastic decline—Western visitors developed an avid appetite for Kangxi porcelain. Because genuine period examples had already become scarce and costly by the late Qing, antique dealers and compradors commissioned vast quantities of newly fired Kangxi-style wares tailored to Western tastes and limited connoisseurship to generate export revenue (with many remaining in China), resulting in a marked decline in firing quality.",
+      "key_tell": "Refined, innovative craftsmanship of a flourishing Golden Age vs. degraded, commercialized mass production catering to the late Qing export trade.",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-08",
+      "dimension_en": "Reign Mark Conventions and Marking Habits",
+      "dimension_zh": "款识规律与落款习惯",
+      "kangxi_1662_1722_traits": "A substantial portion of genuine Kangxi porcelain lacks a contemporary reign mark; while both imperial (guanyao) and commercial kilns occasionally inscribed 'Da Qing Kangxi Nianzhi' or 'Kangxi Nianzhi' marks, these remain relatively scarce. Much more prevalent are pictorial marks (such as the ubiquitous artemisia leaf on blue-and-white wares) and apocryphal Ming marks (jituo kuan) beginning with 'Da Ming' (e.g., Xuande, Chenghua, or Jiajing). Two cultural factors drove the preference for apocryphal marks: nostalgia among the literati for the fallen Ming dynasty (a carryover from the Shunzhi reign), and the superstition—eventually reinforced by imperial Sensitivity—that firing 'Da Qing' or 'Kangxi' onto a vessel meant that if the piece shattered, it portended the shattering of the dynasty or the Emperor himself.",
+      "guangxu_1875_1908_revival_traits": "Frequently inscribed directly with 'Kangxi Nianzhi' or 'Da Qing Kangxi Nianzhi' marks on the base. Upwards of 85% to 90% of market examples carrying such marks are Guangxu-period revivals ('Xiao Kang'). Certain high-grade Guangxu copies (such as variants of Kangxi 'chicken-leg' vases or meiping) feature marks executed by master calligraphers in neat, elegant script with natural cobalt tones, making them highly deceptive.",
+      "key_tell": "Whenever encountering a 'Kangxi Nianzhi' or 'Da Qing Kangxi Nianzhi' base mark, approach the piece with the statistical presumption that there is an 85%–90%+ probability it is a Guangxu copy ('Xiao Kang'); authentication must always prioritize the unglazed paste and foot construction before evaluating the mark.",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-09",
+      "dimension_en": "Paste Quality and Foot-Trimming Craftsmanship",
+      "dimension_zh": "胎质与底部修足工艺",
+      "kangxi_1662_1722_traits": "Across early, middle, and late phases, period Kangxi wares maintain a heavy, potting profile with a dense, hard, and compact body. The unglazed base is pure white with an unctuous sheen, displaying the signature 'glutinous rice paste' (nuomitai) texture (note: a warm, clean white—never a stark, chalky dead-white, which indicates a modern fake). Characteristic foot finishing includes a smoothly rounded, tactile 'loach-back' footrim (niqiubei, typical on huagu beaker vases) with a crisp, sharply defined stepped inner edge (ercentai); brushpots frequently feature the classic 'jade bi-disc' base (yubidi); and large dishes over 20 cm commonly employ a double-channelled grooved footring (shuangquandi) engineered to prevent warping and maximize kiln survival rates.",
+      "guangxu_1875_1908_revival_traits": "The dense compactness of the Kangxi body is entirely lost; exposed paste feels dry and granular, resembling coarse unhusked rice. Due to lax late Qing kiln standards, bases often exhibit adhered kiln ash and grit. Although potters imitated the stepped footrim (ercentai), the bevelled transition is soft, indistinct, and poorly articulated over a rough biscuit. Regardless of decoration—whether blue-and-white or wucai small jars—the underlying foot and paste inevitably betray Guangxu manufacture.",
+      "key_tell": "The base and footrim are the primary giveaways of 'Xiao Kang': period Kangxi ('Lao Kang') shows a dense, heavy, unctuous 'glutinous rice' paste with a rounded 'loach-back' foot, crisp stepped rim, grooved double-ring, or bi-disc base; Guangxu ('Xiao Kang') shows a dry, coarse paste with kiln grit and an indistinct, mushy stepped foot.",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-10",
+      "dimension_en": "Glaze Luster and Unctuousness ('Tight Skin and Bright Glaze')",
+      "dimension_zh": "釉面光泽与肥润度（紧皮亮釉辨析）",
+      "kangxi_1662_1722_traits": "Exemplifies the classic Kangxi 'tight skin and bright glaze' (jinpi liangyou): luminous without any harsh glassy glare (zeiguang), yet never matte. The glaze adheres exceptionally tightly to the body, forming a thick, rich, and unctuous coat. Visually, the white glaze evokes a bowl of steaming, thick white rice congee—luminous, pure, and possessing remarkable depth and tactile viscosity.",
+      "guangxu_1875_1908_revival_traits": "The thick, unctuous glaze quality of the early Qing is gone; white glazed areas display typical late Qing Guangxu surface reflection, appearing noticeably thin, watery, and lacking unctuous depth.",
+      "key_tell": "Period Kangxi ('Lao Kang') glaze is thick, viscous, and luminous with the rich depth of steaming rice congee; Guangxu ('Xiao Kang') glaze appears thin, watery, and devoid of unctuous sheen.",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-11",
+      "dimension_en": "Blue-and-White Coloration and Water-Splitting Wash Techniques",
+      "dimension_zh": "青花发色与分水皴染技法",
+      "kangxi_1662_1722_traits": "Mid-Kangxi examples epitomize a crisp, vibrant, and naturally translucent blue that is effortlessly pleasing to the eye (an unprecedented and unrepeatable achievement, as Yongzheng and Qianlong cobalt tones evolved differently; even though late Kangxi blues gradually transitioned from vivid crispness toward more muted, greyish tones, the paste and glaze remained dense, fine, and pure white). Technically, artisans broke away from traditional flat washes, combining crisp outlines with graded cobalt washes (fenshui) and textured shading (cunran). This yielded rich, distinct tonal gradations and achieved the painterly effect of 'five shades of ink' (mofen wuse).",
+      "guangxu_1875_1908_revival_traits": "The underglaze blue lacks clarity and translucency; in blindly pursuing superficial brightness, it loses the luminous vitality of the original (capturing the outward form without the inner spirit). The brushwork (such as on ladies' robes) foregoes true graded-wash (fenshui) shading, relying merely on rudimentary dark and light strokes to create contrast. In some areas, the painting even appears muddied or blurred, with poorly articulated tonal layers.",
+      "key_tell": "Genuine Kangxi ('Lao Kang') blue-and-white features crisp outlines with true fenshui graded washes, 'five shades of ink,' distinct tonal depth, and luminous clarity; Guangxu revival ('Xiao Kang') blue-and-white relies on simple dark/light strokes without true fenshui, appearing flatly bright yet lacking clarity, often muddied and poorly defined.",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-12",
+      "dimension_en": "Wucai (Hard Enamel / Gu Cai) Pigments and Line Execution",
+      "dimension_zh": "五彩（硬彩/古彩）彩料与线条表现",
+      "kangxi_1662_1722_traits": "Kangxi wucai (famille verte) belongs to the 'hard enamels' (yingcai, also known as gucai), representing the grand finale and ultimate peak of polychrome wucai porcelain. (Famille rose, or fencai, emerged in the late Kangxi period; by the Yongzheng reign, the emperor's refined aesthetic strongly favored the soft, shaded gradations of fencai, bringing the era of wucai to a close as fencai and blue-and-white came to dominate the remainder of the Qing dynasty.) Period Kangxi enamels exhibit exceptional purity of color and a crisp, vitreous quality. The brushwork is lively, meticulous, and remarkably vigorous—sharp where angled and taut where straight—entirely free of sluggish, indecisive curved transitions.",
+      "guangxu_1875_1908_revival_traits": "Although imitating Kangxi wucai, these revival pieces fail to replicate either the taut vigor of the brushwork or the crisp, high-purity quality of the enamels themselves; the painted lines lack decisive, angular strength.",
+      "key_tell": "Period Kangxi ('Lao Kang') wucai exhibits exceptionally pure enamels and crisp, decisive brushwork with sharp angles and taut straight lines; Guangxu ('Xiao Kang') wucai displays weak brushwork and enamels, lacking the vitreous vigour of true 'hard enamels' (yingcai).",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-13",
+      "dimension_en": "Vessel Stature and Period Spirit of Figures and Auspicious Beasts",
+      "dimension_zh": "器型气度与人物瑞兽时代神态",
+      "kangxi_1662_1722_traits": "Overall potting and forms are taut, upright, and robust, capturing both physical vigor and inner spirit. Figural painting exudes a commanding, monumental presence characteristic of a flourishing imperial age, while auspicious beasts appear fierce, muscular, and awe-inspiring.",
+      "guangxu_1875_1908_revival_traits": "Reflecting the twilight decline of the late Qing dynasty during the Guangxu reign, the overall aesthetic betrays a listless, fading spirit. Figures lack bold, commanding linework and presence, instead appearing downcast and melancholic. Auspicious beasts (such as those on Guangxu wucai shangping vases) are devoid of ferocious majesty; instead, with lowered heads, gentle expressions, and wagging tails, they appear docile and ingratiating—resembling harmless household pets.",
+      "key_tell": "Period spirit defines the aesthetic: Kangxi ('Lao Kang') figures stand tall and commanding, while beasts are fierce and majestic; Guangxu ('Xiao Kang') figures appear downcast, and beasts look docile and pet-like.",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    },
+    {
+      "id": "KXGX-14",
+      "dimension_en": "Collectible Value and Market Valuation Disparity",
+      "dimension_zh": "收藏价值与市场行情价差",
+      "kangxi_1662_1722_traits": "Representing the pinnacle of High Qing ('Three Reigns') porcelain quality, genuine Kangxi pieces command robust market prices. For instance, a small period Kangxi tianqiuping (globular bottle vase) fetches around RMB 20,000, while a broad, well-preserved Kangxi brushpot with a bi-disc foot (yubidi) typically trades at approximately RMB 80,000 in the current market.",
+      "guangxu_1875_1908_revival_traits": "Now over a century old, period Guangxu porcelains hold solid collectable value in their own right, though at levels far below genuine Kangxi wares. For example, a small Guangxu-period tianqiuping bearing an apocryphal Kangxi mark (such as the modest example illustrated here) carries a standard market valuation of only RMB 3,000 to 4,000.",
+      "key_tell": "A price differential of several times to over tenfold separates genuine Kangxi ('Lao Kang') from Guangxu revival ('Xiao Kang') wares (e.g., RMB 20,000 vs. RMB 3,000–4,000 for a small tianqiuping); accurate attribution is essential to avoid costly overpaying in the field.",
+      "reference_url": "https://porcelaincode.com/authentication/kangxi-vs-guangxu-revival/"
+    }
+  ]
+}

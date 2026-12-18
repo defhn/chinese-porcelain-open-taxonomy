@@ -1,0 +1,179 @@
+{
+  "source": "PorcelainCode.com",
+  "license": "CC-BY-4.0",
+  "version": "1.1.0",
+  "record_count": 17,
+  "interactive_portal": "https://porcelaincode.com",
+  "records": [
+    {
+      "id": "COBALT-01",
+      "type": "cobalt_pigment",
+      "name_en": "Sumaliqing Cobalt (Smalt / Imported Low-Manganese High-Iron Cobalt)",
+      "name_zh": "苏麻离青（简称苏料，早期历代音译作苏泥勃青、苏勃泥青）",
+      "peak_eras": "Yuan dynasty (used on finest classic Yuan blue-and-white and 'Zhizheng-type' wares; note that while over half of Yuan wares used domestic cobalt, virtually all representative masterpieces employed Sumaliqing), continuing into the Yongle and Xuande periods of t",
+      "key_traits": "Exceptionally high iron content and extremely low metallic manganese content (the exact chemical opposite of contemporaneous high-manganese, low-iron domestic Chinese cobalt).",
+      "modern_fake_tell": "On later and modern reproductions imitating Yuan Sumaliqing, the simulated metallic 'tin-luster' spots tend to protrude above the glaze surface, lacking the organically undulating, predominantly sunken character of genuine examples.",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "COBALT-02",
+      "type": "cobalt_pigment",
+      "name_en": "Shiziqing Cobalt (Asbolite / Native Jiangxi Cobalt)",
+      "name_zh": "石子青（又名画烧青、无名子、无名青、无名异）",
+      "peak_eras": "Used on a portion of wares during the Yuan, Hongwu, and Yongle-Xuande periods; rose to prominence during the Zhengtong 'Interregnum' (e.g., Zhengtong blue-and-white jars) and after the Chenghua period (when Sumaliqing was exhausted and domestic cobalt took cen",
+      "key_traits": "Characteristic of native Chinese cobalt, having a high manganese and low iron content (the opposite of Sumaliqing), resulting in relatively stable firing behavior.",
+      "modern_fake_tell": "",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "COBALT-03",
+      "type": "cobalt_pigment",
+      "name_en": "Pingdengqing Cobalt (Potangqing)",
+      "name_zh": "平等青（又名陂塘青）",
+      "peak_eras": "Discovered and extensively utilized during the Chenghua reign of the Ming dynasty (as seen on celebrated Chenghua blue-and-white cups), continuing through several subsequent Ming reigns and remaining in use past the Wanli period.",
+      "key_traits": "Chemically stable domestic Chinese cobalt.",
+      "modern_fake_tell": "",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "COBALT-04",
+      "type": "cobalt_pigment",
+      "name_en": "Huiqing Cobalt (Mohammedan Blue)",
+      "name_zh": "回青",
+      "peak_eras": "Discovered and introduced into blue-and-white production during the mid-Ming period, reaching peak popularity in the Jiajing reign (when the emperor particularly favored its rich hue).",
+      "key_traits": "When used pure, the pigment diffuses and fails to hold crisp lines (prone to bleeding), and was therefore routinely blended in specific ratios with domestic Shiziqing ('pebble blue').",
+      "modern_fake_tell": "",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "COBALT-05",
+      "type": "cobalt_pigment",
+      "name_en": "Zheliao Cobalt (Zhejiang Cobalt)",
+      "name_zh": "浙料（又名浙青，上等料称元子、顶元子）",
+      "peak_eras": "Entered the historical stage from the Wanli period onward (used continuously through the Tianqi and late Ming eras), persisting into the early Qing, late Kangxi, Yongzheng, Qianlong, Jiaqing, and late Qing periods (Daoguang, Xianfeng, Tongzhi, etc.), serving l",
+      "key_traits": "Relatively stable firing properties, exhibiting the subtle grayish undertone typical of domestic Chinese cobalt.",
+      "modern_fake_tell": "",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "COBALT-06",
+      "type": "cobalt_pigment",
+      "name_en": "Zhumingliao Cobalt (Yunnan Zhuming Cobalt)",
+      "name_zh": "珠明料",
+      "peak_eras": "Discovered and introduced during the Chongzhen reign of the late Ming, continuing through the Shunzhi period to reach its supreme zenith in the Kangxi reign of the Qing dynasty; ceased to be used in the late Kangxi period and thereafter (though Guangxu-period ",
+      "key_traits": "High-purity, premium domestic cobalt capable of producing an extraordinarily wide spectrum of tonal gradations.",
+      "modern_fake_tell": "Late Qing Guangxu reproductions of Kangxi blue-and-white (often bearing apocryphal 'Kangxi Nian Zhi' marks and emulating Kangxi brushwork and Zhumingliao tones) inevitably betray themselves by sacrificing one quality for the other, failing to capture the compl",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "COBALT-07",
+      "type": "cobalt_pigment",
+      "name_en": "Cuimaolan Cobalt (Kingfisher-Feather Blue)",
+      "name_zh": "翠毛蓝",
+      "peak_eras": "Late Ming through the Shunzhi and Kangxi reigns of the Qing dynasty (used concurrently and interchangeably with Zhumingliao), disappearing from production after the Kangxi period.",
+      "key_traits": "Refined to exceptional purity, entirely eliminating the grayish impurity reactions common to domestic cobalt, though trace crystalline pooling still occurs in heavily applied passages.",
+      "modern_fake_tell": "Guangxu-period imitations of Kangxi blue-and-white are unable to truly replicate Cuimaolan's simultaneous combination of dazzling jewel-like brilliance and nuanced tonal layering.",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "COBALT-08",
+      "type": "cobalt_pigment",
+      "name_en": "Other Native Chinese Cobalt Pigments",
+      "name_zh": "其他历代普通国产青料（总括）",
+      "peak_eras": "Widespread across the Yuan dynasty (accounting for well over half of all Yuan blue-and-white output), early Ming (such as Hongwu 'yuhuchunping' vases), and non-imperial ('minyao') kilns throughout the Ming and Qing dynasties.",
+      "key_traits": "Predominantly high-manganese and low-iron, with trace impurities varying considerably by local deposit.",
+      "modern_fake_tell": "",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "GLAZE-01",
+      "type": "glaze_family",
+      "name_en": "Underglaze Blue (Blue-and-White)",
+      "name_zh": "青花",
+      "peak_eras": "Matured in the Yuan dynasty ('Zhizheng' style); thrived during the Ming Yongle, Xuande, Chenghua, Jiajing, Wanli, and Chongzhen periods; reached its technical and artistic zenith in the Qing Kangxi reign, continuing strongly through the Yongzheng and Qianlong ",
+      "key_traits": "Cobalt blue pigment (qinghua) is first painted directly onto the unfired, leather-hard porcelain body (greenware, known as supei or suqi). Once decorated, the piece is coated with a transparent glaze—completely sealing the painted design beneath the glaze layer—and fired a single time in a high-temperature reducing atm",
+      "modern_fake_tell": "Distinguishing from overglaze blue enamel: Underglaze blue (qinghua) lies beneath the glaze, leaving a completely smooth surface that never wears off or fades; by contrast, the blue enamel seen on Qing-dynasty wucai wares is applied on top of an already-fired,",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "GLAZE-02",
+      "type": "glaze_family",
+      "name_en": "Underglaze Red (Youlihong)",
+      "name_zh": "釉里红",
+      "peak_eras": "Pioneered in the Yuan dynasty; matured and flourished during the Ming Hongwu, Yongle, and Xuande reigns; attained supreme technical mastery under the Qing Yongzheng and Qianlong emperors.",
+      "key_traits": "Formulated exclusively with copper oxide as the colorant (for which no other metal can substitute), the pigment is painted onto the unfired porcelain body, coated with a transparent glaze, and fired once at around 1200°C under strictly controlled reducing conditions. Because copper is notoriously volatile and sensitive",
+      "modern_fake_tell": "Authentic Yuan underglaze-red porcelains typically exhibit a naturally aged greyish-white paste (a subtle characteristic that modern medium- and high-grade reproductions struggle to replicate) alongside organic copper-red bleeding and mottling. Care must also ",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "GLAZE-03",
+      "type": "glaze_family",
+      "name_en": "Underglaze Blue and Red",
+      "name_zh": "青花釉里红",
+      "peak_eras": "Pioneered in the late Yuan dynasty; reached its artistic and technical pinnacle during the Qing Yongzheng and Qianlong reigns.",
+      "key_traits": "Cobalt blue and copper-red pigments are painted side by side onto the same unfired biscuit body, covered with a transparent glaze, and fired together in a single operation at approximately 1200°C in a reducing atmosphere—a seamless marriage made possible because both pigments share virtually identical preparation steps",
+      "modern_fake_tell": "Both the blue and red pigments lie entirely beneath the high-fired transparent glaze, clearly distinguishing this single-fired ware from twice-fired polychromes such as wucai or doucai, which pair underglaze cobalt blue with overglaze iron-red enamels.",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "GLAZE-04",
+      "type": "glaze_family",
+      "name_en": "Wucai (Five-Color Polychrome Enamels / Blue-and-White and Wucai)",
+      "name_zh": "五彩（含明代及清初青花五彩）",
+      "peak_eras": "Ming Jiajing, Wanli, and Chongzhen reigns; Qing Shunzhi and Kangxi (zenith) reigns, continuing through the late Qing Guangxu period.",
+      "key_traits": "Pure overglaze wucai: Colored enamels are painted directly onto the glazed surface of an already high-fired white porcelain blank (sutai); without applying any further outer glaze, the piece is fired in a muffle kiln at a low temperature of 600°C–900°C. Underglaze-blue-and-wucai (qinghua wucai, standard from the Ming t",
+      "modern_fake_tell": "Key dating criterion: Examine whether the blue elements lie beneath the glaze (underglaze cobalt substituting for blue enamel, characteristic of twice-fired Ming through Shunzhi pieces) or sit atop the glaze (overglaze blue enamel, perfected under Kangxi and s",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "GLAZE-05",
+      "type": "glaze_family",
+      "name_en": "Falangcai (Porcelain-Body Painted Enamels)",
+      "name_zh": "珐琅彩（宫廷正式名称：瓷胎画珐琅）",
+      "peak_eras": "Imperial court production of the Qing Kangxi, Yongzheng, and Qianlong reigns.",
+      "key_traits": "Finely potted, impeccably glazed white porcelain blanks are painted on the glaze surface with imported or imperial-grade enamel pigments (falangcai); left unglazed over the enamels, the vessels are fired in a low-temperature muffle kiln between 600°C and 900°C.",
+      "modern_fake_tell": "Strictly imperial porcelain-bodied painted enamels (citai huafalang)—relying exclusively on imported enamels under Kangxi and introducing domestic formulations under Yongzheng—these stand far above commercial or even standard imperial wucai and famille rose (f",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "GLAZE-06",
+      "type": "glaze_family",
+      "name_en": "Falangcai (Porcelain-bodied Painted Enamel)",
+      "name_zh": "珐琅彩（瓷胎画珐琅）",
+      "peak_eras": "Qing Kangxi (pioneered with imported enamels), Yongzheng (domestic enamels perfected, expanded palette), and Qianlong (Sino-European synthesis).",
+      "key_traits": "Exclusively an imperial palace craft: Fine, undecorated white porcelain blanks (sutai) were high-fired at the Imperial Kilns in Jingdezhen and shipped directly to the Forbidden City in Beijing. There, master court painters at the Imperial Palace Workshops (Zaobanchu) painted the enamels and fired the vessels on-site in",
+      "modern_fake_tell": "Compared to wucai and famille rose (fencai): Both wucai and fencai span imperial and non-imperial kilns in sizes ranging from miniature to monumental, whereas falangcai was produced strictly in small cabinet formats for imperial handling. Visually, falangcai p",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "GLAZE-07",
+      "type": "glaze_family",
+      "name_en": "Fencai / Famille Rose (Ruancai / Soft Enamel)",
+      "name_zh": "粉彩（软彩）",
+      "peak_eras": "Pioneered in the late Kangxi reign, matured under Yongzheng, reached its technical zenith under Qianlong, and remained dominant throughout the late Qing and Republic periods.",
+      "key_traits": "Pioneered in the late Kangxi reign. While initially borrowing pigments from the wucai palette, its defining technical breakthrough was the introduction of 'glass white' (bolibai), an opaque lead-silicate-arsenate white enamel. Production sequence: Outlines are first drawn onto a high-fired white porcelain blank and fil",
+      "modern_fake_tell": "Distinguishing from wucai ('hard enamels' or yingcai/gucai): Wucai lacks an opaque bolibai underlayer, resulting in flat, translucent, jewel-like colors without pastel shading; famille rose (fencai) employs a bolibai base that creates slight tactile relief, so",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "GLAZE-08",
+      "type": "glaze_family",
+      "name_en": "Qianjiangcai (Light Umber / Literati-style Overglaze Enamel)",
+      "name_zh": "浅绛彩",
+      "peak_eras": "Late Qing Tongzhi and Guangxu reigns into the Republic period (traceable to Daoguang/Xianfeng in exceptionally rare instances).",
+      "key_traits": "Emerged during the late Qing Xianfeng and Tongzhi reigns (flourishing primarily from the Tongzhi and Guangxu periods into the Republic era; authentic Daoguang or Xianfeng precursors are exceedingly rare, and overall surviving numbers remain relatively modest). Correcting a common misconception: Qianjiangcai ('pale umbe",
+      "modern_fake_tell": "Distinguishing from famille rose (fencai): Famille rose relies on an opaque bolibai base to build rich, velvety, pastel enamels, usually depicting auspicious folk motifs or ornate courtly designs; qianjiangcai omits bolibai altogether, applying thin, muted wat",
+      "reference_url": "https://porcelaincode.com/wares/"
+    },
+    {
+      "id": "GLAZE-09",
+      "type": "glaze_family",
+      "name_en": "Wucai (Yingcai / Hard Enamel / Gucai / Archaic Enamel)",
+      "name_zh": "五彩（硬彩 / 古彩）",
+      "peak_eras": "Originated in the Ming Xuande period and continued throughout the Ming and Qing dynasties (with the Jiajing, Wanli, and Kangxi reigns marking major zeniths)",
+      "key_traits": "First introduced during the Ming Xuande period. Early examples employ underglaze cobalt blue (qinghua)—later superseded by overglaze blue enamel—combined with foundational overglaze red, yellow, and green enamels fired at a low temperature.",
+      "modern_fake_tell": "Compared to famille rose (fencai or 'soft enamels', ruancai): wucai lacks opaque white arsenic pigment (boli bai), resulting in bold, translucent, unmodulated colors without pastel shading. Compared to falangcai: wucai encompasses large-scale vessels and was p",
+      "reference_url": "https://porcelaincode.com/wares/"
+    }
+  ]
+}

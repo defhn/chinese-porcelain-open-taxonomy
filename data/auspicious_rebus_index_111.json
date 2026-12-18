@@ -1,7 +1,7 @@
 {
   "source": "PorcelainCode.com",
   "license": "CC-BY-4.0",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "record_count": 111,
   "interactive_portal": "https://porcelaincode.com",
   "records": [
@@ -947,7 +947,7 @@
       "name_zh": "八仙过海（花卉谐音纹）",
       "elements": "Hydrangea (historically termed Baxianhua, 'Eight Immortals Flower') | Crabapple Blossom (Haitang)",
       "meaning_en": "Uses hydrangea ('Eight Immortals flower') and crabapple ('hai', sea) to form a floral pun on 'The Eight Immortals Crossing the Sea', symbolizing longevity blessings, resourcefulness, and triumph through diverse talents.",
-      "gift_occasion_en": "Birthday & Longevity Celebrations / Career Milestone & Exam Success",
+      "gift_occasion_en": "Birthday & Longevity Celebrations | Career Milestone & Exam Success",
       "typical_eras": "Ming and Qing dynasties.",
       "reference_url": "https://porcelaincode.com/rebus/eight-immortals-crossing-the-sea-meaning/"
     },
@@ -958,7 +958,7 @@
       "name_zh": "暗八仙",
       "elements": "Double Gourd (attribute of Li Tieguai) | Fan (attribute of Zhongli Quan / Han Zhongli) | Sword (attribute of Lu Dongbin) | Jade Clappers or Castanets (attribute of Cao Guojiu) | Flower Basket (attribute of Lan Caihe) | Fish-Drum or Fly-Whisk (attribute of Zhang Guolao) | Flute (attribute of Han Xiangzi) | Lotus Blossom or Bamboo Skimmer (attribute of He Xiangu)",
       "meaning_en": "Substitutes the Eight Daoist Immortals with their eight signature talismans, invoking divine protection, longevity, good fortune, and exorcism of evil.",
-      "gift_occasion_en": "Birthday & Longevity Celebrations / Housewarming & Auspicious Blessings",
+      "gift_occasion_en": "Birthday & Longevity Celebrations | Housewarming & Auspicious Blessings",
       "typical_eras": "Extremely popular during the Qing Kangxi period and enduring throughout the Qing dynasty.",
       "reference_url": "https://porcelaincode.com/rebus/emblems-of-the-eight-immortals-meaning/"
     },
@@ -969,7 +969,7 @@
       "name_zh": "和合二仙（荷盒/禾盒谐音）",
       "elements": "The Two Monks Hanshan and Shide (Ming dynasty) or Twin Boys (Qing to Republic period) | Lotus Blossom or Rice Seedlings | Round Covered Box",
       "meaning_en": "Puns on lotus/grain (he = harmony) and round lidded box (he = union) held by the twin figures, wishing wedded bliss, marital concord, and family harmony.",
-      "gift_occasion_en": "Weddings & Anniversaries / Family Gatherings & Reconciliation",
+      "gift_occasion_en": "Weddings & Anniversaries | Family Gatherings & Reconciliation",
       "typical_eras": "Ming dynasty (Hongzhi, Jiajing, Wanli) through the Qing dynasty and Republic period.",
       "reference_url": "https://porcelaincode.com/rebus/harmony-and-union-meaning/"
     },
@@ -991,7 +991,7 @@
       "name_zh": "太师少师（太狮少狮）",
       "elements": "Adult Buddhist Lion | Buddhist Lion Cub",
       "meaning_en": "Wishing both father and son attainment of the highest imperial court ranks across generations.",
-      "gift_occasion_en": "Career promotion / Birth of a son / Civil service success",
+      "gift_occasion_en": "Career promotion | Birth of a son | Civil service success",
       "typical_eras": "Ming and Qing dynasties.",
       "reference_url": "https://porcelaincode.com/rebus/grand-tutor-and-junior-tutor-meaning/"
     },
@@ -1002,7 +1002,7 @@
       "name_zh": "福禄寿",
       "elements": "Bats | Spotted deer | Peaches of longevity",
       "meaning_en": "Complete attainment of the three supreme life ideals: good fortune, high status/wealth, and long life.",
-      "gift_occasion_en": "Birthday / Retirement / General celebration",
+      "gift_occasion_en": "Birthday | Retirement | General celebration",
       "typical_eras": "Mid-to-late Ming through Qing dynasty",
       "reference_url": "https://porcelaincode.com/rebus/blessings-official-emolument-and-longevity-meaning/"
     },
@@ -1013,7 +1013,7 @@
       "name_zh": "三阳开泰（九阳启泰）",
       "elements": "Three rams (or nine rams) | Pine, bamboo, and prunus, or a rising sun",
       "meaning_en": "New Year blessing signifying the passing of winter, the waxing of Yang energy, and a prosperous, peaceful new beginning.",
-      "gift_occasion_en": "Lunar New Year / Business opening",
+      "gift_occasion_en": "Lunar New Year | Business opening",
       "typical_eras": "Ming Jiajing period through Qing dynasty",
       "reference_url": "https://porcelaincode.com/rebus/three-rams-ushering-in-auspicious-spring-meaning/"
     },
@@ -1024,7 +1024,7 @@
       "name_zh": "松鼠葡萄（多子多孙）",
       "elements": "Squirrels | Grapevines and clusters of grapes",
       "meaning_en": "Wishing a couple prolific fertility and unbroken generations of sons and grandsons.",
-      "gift_occasion_en": "Wedding / Anniversary",
+      "gift_occasion_en": "Wedding | Anniversary",
       "typical_eras": "Ming and Qing dynasties, notably the Kangxi and Qianlong periods",
       "reference_url": "https://porcelaincode.com/rebus/songshu-putao-meaning/"
     },
@@ -1035,7 +1035,7 @@
       "name_zh": "洪福齐天",
       "elements": "A band of iron-red bats encircling the rim or upper register (often amidst scrolling auspicious clouds)",
       "meaning_en": "May your boundless good fortune reach as high as the heavens.",
-      "gift_occasion_en": "Imperial birthday / Grand elder birthday",
+      "gift_occasion_en": "Imperial birthday | Grand elder birthday",
       "typical_eras": "Qing dynasty",
       "reference_url": "https://porcelaincode.com/rebus/vast-blessings-equal-to-heaven-meaning/"
     },
@@ -1046,7 +1046,7 @@
       "name_zh": "福寿绵长·岁岁如意",
       "elements": "Bats | Shou (longevity) characters | Endless knot (panchang, one of the Eight Buddhist Emblems) | Composite floral scrolls (baoxianghua) | Grain-ear brocade ground | Ruyi-cloud scrolls",
       "meaning_en": "Unbroken blessings and longevity, with every passing year bringing peace and fulfilled wishes.",
-      "gift_occasion_en": "Imperial Lantern Festival / Grand birthday",
+      "gift_occasion_en": "Imperial Lantern Festival | Grand birthday",
       "typical_eras": "Qing Qianlong and Jiaqing periods",
       "reference_url": "https://porcelaincode.com/rebus/endless-blessings-and-longevity-wishes-fulfilled-year-after-year-meaning/"
     },
@@ -1057,7 +1057,7 @@
       "name_zh": "鲤跃龙门（鲤鱼跳龙门）",
       "elements": "Carp | Dragon Gate and cresting sea waves",
       "meaning_en": "Passing the civil service examinations, rapid rise in social status and career, and hoping one's son achieves greatness.",
-      "gift_occasion_en": "Academic exams / Graduation / Career promotion",
+      "gift_occasion_en": "Academic exams | Graduation | Career promotion",
       "typical_eras": "Ming Zhengtong and Jiajing periods, and throughout the Ming and Qing dynasties",
       "reference_url": "https://porcelaincode.com/rebus/rebus-liyu-tiaolongmen-meaning/"
     },
@@ -1068,7 +1068,7 @@
       "name_zh": "连年有余",
       "elements": "Fish (especially silver carp or catfish) | Lotus blossoms and pads (or the endless knot)",
       "meaning_en": "Continuous surplus and prosperity year after year.",
-      "gift_occasion_en": "Lunar New Year / Housewarming / Business opening",
+      "gift_occasion_en": "Lunar New Year | Housewarming | Business opening",
       "typical_eras": "Song, Yuan, Ming, and Qing dynasties (especially prevalent in the Kangxi period and mid-to-late Qing)",
       "reference_url": "https://porcelaincode.com/rebus/rebus-liannian-youyu-meaning/"
     },
@@ -1079,7 +1079,7 @@
       "name_zh": "瓜瓞绵绵",
       "elements": "Melons or gourds on scrolling vines | Butterflies",
       "meaning_en": "May your children and grandchildren multiply and prosper endlessly like spreading melon vines.",
-      "gift_occasion_en": "Weddings / Birth of a child",
+      "gift_occasion_en": "Weddings | Birth of a child",
       "typical_eras": "Qing Yongzheng and Qianlong periods",
       "reference_url": "https://porcelaincode.com/rebus/endless-generations-of-descendants-meaning/"
     },
@@ -1090,7 +1090,7 @@
       "name_zh": "大吉富贵",
       "elements": "Golden pheasant | Tree peony",
       "meaning_en": "Supreme good fortune combined with wealth and high status.",
-      "gift_occasion_en": "New Year / Housewarming / Business opening",
+      "gift_occasion_en": "New Year | Housewarming | Business opening",
       "typical_eras": "Qing dynasty (especially prominent on wucai, famille rose / fencai, and falangcai wares)",
       "reference_url": "https://porcelaincode.com/rebus/great-auspiciousness-wealth-and-honor-meaning/"
     },
@@ -1101,7 +1101,7 @@
       "name_zh": "锦上添花",
       "elements": "Golden pheasant | Assorted flowers",
       "meaning_en": "Making what is already splendid even more glorious; blessing upon blessing.",
-      "gift_occasion_en": "Promotions / Anniversaries / General congratulations",
+      "gift_occasion_en": "Promotions | Anniversaries | General congratulations",
       "typical_eras": "Qing dynasty",
       "reference_url": "https://porcelaincode.com/rebus/adding-flowers-to-brocade-meaning/"
     },
@@ -1112,7 +1112,7 @@
       "name_zh": "科举中甲（一甲传胪）",
       "elements": "Ducks (or crabs) | Reeds",
       "meaning_en": "Achieving top honors in the imperial palace examination and embarking on a grand journey.",
-      "gift_occasion_en": "Farewell for travelers/scholars / Examinations",
+      "gift_occasion_en": "Farewell for travelers/scholars | Examinations",
       "typical_eras": "Song, Yuan, Ming, and Qing dynasties",
       "reference_url": "https://porcelaincode.com/rebus/passing-the-palace-examination-in-the-top-ranks-meaning/"
     },
@@ -1123,7 +1123,7 @@
       "name_zh": "荣华富贵",
       "elements": "Lotus blossoms | Tree peonies",
       "meaning_en": "Flourishing glory and abundant wealth.",
-      "gift_occasion_en": "Housewarming / Weddings / Festive gifts",
+      "gift_occasion_en": "Housewarming | Weddings | Festive gifts",
       "typical_eras": "Song, Yuan, Ming, and Qing dynasties",
       "reference_url": "https://porcelaincode.com/rebus/glory-splendor-wealth-and-rank-meaning/"
     },
@@ -1134,7 +1134,7 @@
       "name_zh": "富贵荣华到白头",
       "elements": "Lotus blossoms | Tree peonies | Chinese bulbuls (white-headed bulbuls)",
       "meaning_en": "Enjoying lifelong prosperity and marital harmony together into old age.",
-      "gift_occasion_en": "Weddings / Wedding anniversaries",
+      "gift_occasion_en": "Weddings | Wedding anniversaries",
       "typical_eras": "Ming and Qing dynasties",
       "reference_url": "https://porcelaincode.com/rebus/wealth-and-glory-until-white-haired-old-age-meaning/"
     },
@@ -1145,7 +1145,7 @@
       "name_zh": "福寿三多（三多纹）",
       "elements": "Finger citron (Buddha's hand) | Peach of longevity | Pomegranate",
       "meaning_en": "Abundance of blessings, longevity, and children",
-      "gift_occasion_en": "Wedding / Milestone Birthday / Family Celebration",
+      "gift_occasion_en": "Wedding | Milestone Birthday | Family Celebration",
       "typical_eras": "Qing dynasty (such as Qianlong yellow-ground blue-and-white vases and Daoguang famille rose Sanduo bowls)",
       "reference_url": "https://porcelaincode.com/rebus/three-abundances-meaning/"
     },
@@ -1167,7 +1167,7 @@
       "name_zh": "平安如意 / 吉庆如意 / 富贵如意",
       "elements": "Ruyi scepter (or lingzhi fungus) | Precious vase / halberd and musical chime / peony",
       "meaning_en": "Peace, joyful celebration, wealth, and having all wishes come true",
-      "gift_occasion_en": "Housewarming / New Year / Career Promotion",
+      "gift_occasion_en": "Housewarming | New Year | Career Promotion",
       "typical_eras": "Ming and Qing dynasties",
       "reference_url": "https://porcelaincode.com/rebus/peace-auspicious-celebration-wealth-and-fulfillment-of-wishes-meaning/"
     },
@@ -1178,7 +1178,7 @@
       "name_zh": "福在眼前 / 喜在眼前",
       "elements": "Bat (or magpie) | Pierced ancient bronze coin",
       "meaning_en": "Good fortune or joyous events are right before your eyes",
-      "gift_occasion_en": "New Year / Wedding / Business Opening",
+      "gift_occasion_en": "New Year | Wedding | Business Opening",
       "typical_eras": "Ming and Qing dynasties",
       "reference_url": "https://porcelaincode.com/rebus/blessings-before-your-eyes-joy-before-your-eyes-meaning/"
     },
@@ -1189,7 +1189,7 @@
       "name_zh": "连升三级 / 一路连升 / 金玉满堂 / 马上封侯 / 独占鳌头 / 鹤鹿同春 / 莲生贵子 / 年年有余",
       "elements": "Halberd (for 'grades' or 'ranks') | Egret and lotus (for 'continuous success all the way') | Goldfish (for 'gold and jade') | Steed and monkey (for 'immediate conferment of noble rank') | Makara or dragon-fish (for 'taking first place in the imperial examinations') | Crane and deer (for 'crane and deer sharing eternal spring') | Lotus and boys (for 'continuous birth of noble sons') | Lotus and fish (for 'abundance year after year')",
       "meaning_en": "Rapid promotion, hall filled with gold and jade, immediate ennoblement, topping examinations, shared longevity, continuous noble sons, and yearly surplus",
-      "gift_occasion_en": "Promotion / Academic Exam / Wedding / New Year",
+      "gift_occasion_en": "Promotion | Academic Exam | Wedding | New Year",
       "typical_eras": "Ming and Qing dynasties (e.g., Jingtai blue-and-white bowls with 'duzhan aotou' dragon-fish motifs; Hongzhi blue-and-white bowls with 'helu tongchun' crane and deer designs; Longqing blue-and-white bowls with 'liansheng guizi' lotus-and-boy medallions; Qianlong doucai and blue-and-white beast-handled vases with scrolling lotus and 'niannian youyu' fish motifs)",
       "reference_url": "https://porcelaincode.com/rebus/classic-homophonic-exam-wealth-and-fertility-rebuses-meaning/"
     },
@@ -1200,7 +1200,7 @@
       "name_zh": "功名富贵（及牡丹系列吉祥组合）",
       "elements": "Crowing rooster | Peony blossoms (optionally paired with Chinese bulbul / Chinese rose / cat and butterfly / porcelain vase / hibiscus / Taihu rock / citron / paradise flycatcher / fish / narcissus / longevity peach)",
       "meaning_en": "Attaining both scholarly/official renown and abundant wealth (with variations for marital longevity, 80th/90th birthdays, peace, and destiny)",
-      "gift_occasion_en": "Career Success / 80th/90th Elder Birthday (Cat & Butterfly) / Wedding / Anniversary",
+      "gift_occasion_en": "Career Success | 80th/90th Elder Birthday (Cat & Butterfly) | Wedding | Anniversary",
       "typical_eras": "Yuan, Ming, and Qing dynasties to the modern era",
       "reference_url": "https://porcelaincode.com/rebus/official-honors-and-wealth-meaning/"
     },
@@ -1211,7 +1211,7 @@
       "name_zh": "三羊开泰（附：九羊启泰）",
       "elements": "Three rams (or nine rams) | Sun | Hillside, pines and cypresses, young trees, and grasses (or, on Daoguang famille rose wares, white prunus, red nandina berries, Chinese roses, and ornamental rocks)",
       "meaning_en": "Auspicious beginning of spring, flourishing fortune, successful marriage prospects, and smooth prosperity in all endeavors.",
-      "gift_occasion_en": "New Year Greeting / Business Opening / Wealth Blessing / Engagement & Marriage Wishes",
+      "gift_occasion_en": "New Year Greeting | Business Opening / Wealth Blessing | Engagement & Marriage Wishes",
       "typical_eras": "First seen in the mid-to-late Ming dynasty (typified by Jiajing wares) and popular throughout the Qing dynasty (such as Daoguang famille rose)",
       "reference_url": "https://porcelaincode.com/rebus/three-rams-bringing-prosperity-renewal-of-spring-meaning/"
     },
@@ -1222,7 +1222,7 @@
       "name_zh": "锦上添花（锦地花）",
       "elements": "Continuous geometric brocade-ground patterns (hydrangea, tortoise-shell, cross, or 'ji'-character diaper grounds) | Overglaze polychrome floral motifs",
       "meaning_en": "Adding beauty to what is already splendid; doubling good fortune and prosperity.",
-      "gift_occasion_en": "Promotion / Wedding / Grand Celebration",
+      "gift_occasion_en": "Promotion | Wedding | Grand Celebration",
       "typical_eras": "Introduced at the Jingdezhen kilns during the Yuan dynasty and widely popular throughout the Ming and Qing dynasties (e.g., late Ming red-and-green enamels and Qianlong graviata/zhadao famille rose wares)",
       "reference_url": "https://porcelaincode.com/rebus/adding-flowers-onto-brocade-meaning/"
     }

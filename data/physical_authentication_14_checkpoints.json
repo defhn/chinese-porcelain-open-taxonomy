@@ -1,0 +1,163 @@
+{
+  "source": "PorcelainCode.com",
+  "license": "CC-BY-4.0",
+  "version": "1.1.0",
+  "record_count": 14,
+  "interactive_portal": "https://porcelaincode.com",
+  "records": [
+    {
+      "id": "AUTH-01",
+      "slug": "luster-assessment",
+      "name_en": "Luster Assessment: Harsh Glare (Zeiguang) vs. Mellow Patina",
+      "name_zh": "光泽判定法——贼光与温润柔和光",
+      "weight_level": "high_veto",
+      "core_principle": "Centuries of normal handling, natural oxidation, and microscopic wear impart a warm, jade-like, soft, and pleasing aged luster to antique ceramic glazes—commonly referred to in a broad sense as 'precious luster' (baoguang). Conversely, newly fired reproductions, even after preliminary artificial aging, retain a harsh, ",
+      "authentic_summary": "The luster is soft, gentle, and warm like mutton-fat jade, utterly pleasing to the eye without any harshness (as seen on authentic early Qing blue-and-white small jars with phoenix motifs, or genuine Qing overglaze-enameled figural jars).",
+      "modern_fake_summary": "Brimming with 'thief's glare' (heavy kiln glare / huoqi): the gloss is exceptionally harsh, blinding, aggressive, and overly flashy (as seen on modern reproduction blue-and-white figural jars or imitation overglaze-enameled figural cups).",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-02",
+      "slug": "iridescent-clam-shell-luster-haliguang-strict-baoguang-authentication",
+      "name_en": "Iridescent 'Clam-Shell Luster' (Haliguang / Strict Baoguang) Authentication",
+      "name_zh": "光泽判定法——狭义“宝光”（蛤蜊光）辨伪",
+      "weight_level": "medium_supporting",
+      "core_principle": "Although collectors colloquially refer to the mellow sheen of genuine antiques as 'precious luster' (baoguang), in strict connoisseurship and academic terms, baoguang specifically denotes 'clam-shell iridescence' (geliguang). Occurring exclusively on overglaze enamels (such as wucai and famille rose / fencai), it is a ",
+      "authentic_summary": "Appears only sporadically in unobtrusive, localized areas around overglaze enamels (such as the ornamental rockwork on an authentic Tongzhi-period famille rose bowl), never blanketing the entire composition uniformly.",
+      "modern_fake_summary": "Artificial clam-shell iridescence chemically induced along the edges of the enamels through modern weak-acid immersion.",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-03",
+      "slug": "glaze-surface-tactile-test",
+      "name_en": "Glaze Surface & Tactile Test: Pigment Penetration vs. Acid-Etched Matte Finish",
+      "name_zh": "釉面判定法——发色沉浮与酸咬手感测试",
+      "weight_level": "high_veto",
+      "core_principle": "Glaze authentication encompasses one's holistic first impression of the design, palette, decoration, and surface texture. Genuine pieces utilize pure natural mineral pigments applied with meticulous period brushwork; combined with the passage of time, both pale and intense colors appear deeply integrated—'sunk into the",
+      "authentic_summary": "Pigments and motifs sink deeply into the body-glaze matrix (whether delicate pale washes, richly heaped blue-and-white, or overglaze wucai), displaying a composed, resonant tonality and natural aged depth.",
+      "modern_fake_summary": "Colors and simulated aging 'float on the surface'; the palette appears brash, overly vivid, glaring, and flashy (as seen on reproduction blue-and-white 'cracked-ice and prunus' jars, where even underglaze decoration looks strangely superficial).",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-04",
+      "slug": "micro-scratch-forensics",
+      "name_en": "Micro-Scratch Forensics: Multi-Layered Stratigraphy ('New Over Old') vs. Artificial Abrasion",
+      "name_zh": "划痕判定法——纵深叠压（新压老）与非规则性",
+      "weight_level": "high_veto",
+      "core_principle": "Antique vessels passed down over centuries and across generations undergo countless routine wipings, placements, and incidental knocks (minor surface abrasions from hard objects that stop short of forming cracks or hairlines). Consequently, authentic wear scratches are inherently random—lacking any uniform directional ",
+      "authentic_summary": "Random wear patterns: completely irregular with no repetitive motion paths (crisscrossing at all angles, long and short, thick and thin, occasionally punctuated by isolated impact pits or localized 'meteor-shower' clusters surrounded by multi-directional scratches of varying lengths—just like an everyday dining bowl or teacup used over decades).",
+      "modern_fake_summary": "Uniform sanding or grinding tracks (instant disqualifier): broad areas showing rhythmic horizontal, vertical, or sweeping circular arcs (for example, telltale circular sanding swirls on a fake Imperial Guangxu six-character-mark famille rose bowl, or mechanical grinding wheel marks on a footring).",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-05",
+      "slug": "special-provenance-verification",
+      "name_en": "Special Provenance Verification: Excavated ('Shengkeng' Encrustation/Permeation) & Hoard ('Jiaocang') Claims",
+      "name_zh": "细节判定法——生坑（土锈/土沁）与窖藏辨伪",
+      "weight_level": "high_veto",
+      "core_principle": "When offering pieces devoid of heirloom wear scratches, unscrupulous dealers frequently claim provenance from 'freshly excavated burials' (shengkeng) or 'untouched hoards/cellars' (jiaocang) to excuse brand-new characteristics. 1. Genuine excavated wares (shengkeng) endure centuries of subterranean chemical etching ('e",
+      "authentic_summary": "Genuine earth encrustation (tuxiu): mineralized and fused tenaciously to the surface alongside subterranean glaze etching; scraping firmly with sharp metal scissors leaves only a faint white scratch atop the deposit without flaking or dislodging it.",
+      "modern_fake_summary": "Fake earth encrustation (instant disqualifier): mud is loosely adhered or glued to the exterior, looking fresh, garish, or slightly damp; no metal tool is needed—a gentle scrape with a fingernail flakes the dirt right off, exposing a brand-new foot and raw glaze underneath (rampant among imitation Tang/Song monochromes and archaistic wares).",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-06",
+      "slug": "base-footring-assessment",
+      "name_en": "Base & Footring Assessment: 'Dry-Aged' Patina (Ganlaodi) vs. Dampness & Hidden Star-Cracks",
+      "name_zh": "胎底判定法——“干老底”皮壳与内冲鸡爪纹检验",
+      "weight_level": "high_veto",
+      "core_principle": "Over centuries of display, burial, or daily handling—being repeatedly lifted, set down, and slid across wooden tables or stone surfaces—the base of an antique vessel (including glazed recesses, unglazed biscuit areas, footrings, or tripod feet) inevitably develops a distinct 'dry, aged base' (ganlaodi). Here, 'dryness'",
+      "authentic_summary": "Dry, aged base on heirloom pieces (e.g., an early Qing blue-and-white jarlet painted with phoenixes): The footring and unglazed biscuit appear thoroughly dehydrated, utterly devoid of moisture, yet crisp and clean. Prolonged friction against flat surfaces transforms the patina into a dense, armor-like skin (pike) that naturally resists grease and grime. One observes organic wear from lifting and sliding, crisp bamboo-knife trimming marks, and a dry, settled quality around natural glaze-pooling flaws.",
+      "modern_fake_summary": "The base exhibits a 'damp,' greasy, or freshly fired raw quality, lacking the settled dehydration of age.",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-07",
+      "slug": "base-dryness-cleanliness-and-bamboo-knife-trimming-traces",
+      "name_en": "Base Dryness, Cleanliness, and Bamboo-Knife Trimming Traces",
+      "name_zh": "胎底干爽洁净度与竹刀修底痕迹",
+      "weight_level": "high_veto",
+      "core_principle": "The unglazed biscuit and footring of genuine antique ceramics—even pieces dating as late as the Late Qing and Republic periods—must exhibit a thoroughly 'dry' and 'crisp' state resulting from natural oxidation and normal friction over time. Simultaneously, they retain assured, organic bamboo-knife trimming marks and a ",
+      "authentic_summary": "The base and footring are thoroughly dry, crisp, and clean, growing ever drier and smoother with handling; time-burnished patina lends the footring a warm, jade-like smoothness with a gentle sheen even under strong light (as seen on an unmistakably genuine Republic period famille rose floral bowl, which, though less than a century old, fully exhibits these dry, crisp characteristics on its foot).",
+      "modern_fake_summary": "The base and footring convey a sensory impression of dampness, trapped moisture, or loose porosity, accompanied by a harsh, glassy glare ('thief's light', zeiguang) across both glaze and base under direct illumination.",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-08",
+      "slug": "base-trace-logic",
+      "name_en": "Base Trace Logic: Grime Stratification, Uneven Wear, and Chemical Etching",
+      "name_zh": "胎底正确痕迹判定：脏灰分布、磨损逻辑与化学咬蚀鉴别",
+      "weight_level": "high_veto",
+      "core_principle": "Dirt, grease accretions, and wear on a genuine antique base obey the laws of physics and gradual accumulation over time: genuine grime exhibits chronological depth, turns naturally yellowish, and lodges firmly in recessed dead corners untouched by friction. Heavy vessels inevitably wear unevenly, and normal display nev",
+      "authentic_summary": "Grime and oily deposits are distributed entirely at random: combining kiln-ash residue and firing spots with centuries-old household dust, transitioning organically between thick encrustations, clean dry zones, and faint smudges with clear chronological layering.",
+      "modern_fake_summary": "Monotone, uniform grime: identical, raw coloration lacking tonal variation or chronological layering, clearly smeared on all at once.",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-09",
+      "slug": "paste-texture-aged-patina-vs-tofu-like-tenderness-and-adhered-firing-sand",
+      "name_en": "Paste Texture (Aged Patina vs. Tofu-like Tenderness) and Adhered Firing Sand",
+      "name_zh": "胎底质地（老辣感与新嫩感）及粘砂底真伪鉴别",
+      "weight_level": "high_veto",
+      "core_principle": "Through centuries of oxidation and friction, the unglazed base of an antique vessel acquires a weathered, seasoned character. No matter how aggressively a modern reproduction is distressed, its paste betrays the raw 'vivid freshness' of a newly opened kiln and a moisture-laden, tender texture akin to soft silken tofu. ",
+      "authentic_summary": "The base and footring exhibit a tough, deeply seasoned texture (growing firmer and sleeker with wear like a broken-in leather shoe sole), combining crisp dryness with a natural oxidation skin.",
+      "modern_fake_summary": "Raw vividness and freshness: Artificial ash and staining applied immediately after firing look glaringly fresh, raw, and discordant with natural centuries-long oxidation.",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-10",
+      "slug": "base-paste-compactness-vs-bread-like-porosity-across-eras",
+      "name_en": "Base Paste Compactness vs. Bread-like Porosity Across Eras",
+      "name_zh": "器底松紧度判定法与年代递减规律",
+      "weight_level": "high_veto",
+      "core_principle": "Ancient porcelain bodies—exemplified above all by Song dynasty kilns and Jian ware tea bowls (Jianzhan)—possess an exceptionally compact, dense, and hard basal structure reminiscent of solid cast iron, remaining tight and bone-dry even after centuries of submersion in rivers or oceans. Modern archaistic reproductions, ",
+      "authentic_summary": "Genuine Song dynasty bases (e.g., a kintsugi-repaired Song Jian ware bowl, a canal-salvaged Song white-glazed wine cup, or a Song folk-kiln white jarlet): The basal paste is extraordinarily dense, compact, and unyielding—looking and feeling like solid iron—while remaining bone-dry and clean. Under bright direct light, both the body glaze and thick glaze teardrops emit a warm, subdued sheen.",
+      "modern_fake_summary": "Bread-like porosity (e.g., modern Jian ware fakes paired with Japanese boxes, fake Song Jun ware 'chicken-heart' jars, and assorted modern Song-style reproductions): The basal biscuit appears puffy, loose, and porous like soft leavened bread or chocolate brioche—spongy, damp-looking, and raw, typically smeared with blackish fake grease and fabricated earth encrustations.",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-11",
+      "slug": "flint-red-huoshihong-kiln-red-vs-huangyizi-authentication",
+      "name_en": "Flint Red ('Huoshihong' / Kiln Red) vs. 'Huangyizi' Authentication",
+      "name_zh": "细节判定法：露胎火石红（窑红）与黄衣子鉴别",
+      "weight_level": "high",
+      "core_principle": "Flint-red (huoshihong, also known as kiln-red or yaohong) is a reddish-brown or orange-yellow coloration found on porcelains from Jingdezhen and other kilns from the Yuan and Ming dynasties onward. Caused by incomplete levigation of the clay leaving residual iron and other minerals inside the body, it oxidizes and exud",
+      "authentic_summary": "Strictly confined to unglazed biscuit areas at the base, displaying red, russet-brown, pale red, or deep ochre-yellow tones reminiscent of natural volcanic rock (commonly seen on Jingdezhen bodies from the Yuan and Ming onward, such as late Qing wucai jarlet study examples)",
+      "modern_fake_summary": "Floating on the surface (unrooted): pigment sits shallowly atop the exposed biscuit, lacking any transitional depth or anchor extending from inside the paste",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-12",
+      "slug": "flint-red-kiln-fire-orange-red-huoshihong-authentication",
+      "name_en": "Flint Red (Kiln-Fire Orange-Red / Huoshihong) Authentication",
+      "name_zh": "火石红（窑红）真伪判定",
+      "weight_level": "high_veto",
+      "core_principle": "Genuine flint-red (huoshihong) originates from incompletely refined porcelain clay containing residual iron and trace minerals, which naturally migrate and extrude outward from deep within the paste during high-temperature firing; over centuries of natural aging, it develops an arid, time-worn texture and mellow patina",
+      "authentic_summary": "Exudes outward from deep within the paste, conveying a powerful 'rooted' quality and the visual tension of bursting forth from inside the vessel's body",
+      "modern_fake_summary": "Unrooted, sitting shallowly on the surface of the biscuit (caused by brush application or manual smearing)",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-13",
+      "slug": "microscopic-glaze-bubble-analysis-kiln-fuel-evolution-bubble-lifecycle",
+      "name_en": "Microscopic Glaze Bubble Analysis (Kiln Fuel Evolution & Bubble Lifecycle)",
+      "name_zh": "微观气泡判定法（窑炉燃料演变与死亡气泡）",
+      "weight_level": "high",
+      "core_principle": "Porcelains of every period (Tang, Song, Yuan, Ming, Qing, Republic, and contemporary) and every category (wucai, fencai / famille rose, monochrome glazes, etc.) contain glaze bubbles. Bubble morphology is governed jointly by 'intrinsic firing factors' (kiln technology, glaze thickness, firing temperature, and kiln atmo",
+      "authentic_summary": "Bubbles are arranged in a completely random, loose, and irregular scatter, varying unpredictably between large and small in independent clusters without any discernible pattern",
+      "modern_fake_summary": "Bubbles exhibit near-perfect circularity and striking uniformity in size and shape—a 'standardized model' effect (whether within large-bubble or small-bubble clusters, they look virtually identical, like clones)",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    },
+    {
+      "id": "AUTH-14",
+      "slug": "breakage-fracture-edges-chakou-and-grime-logic",
+      "name_en": "Breakage, Fracture Edges (Chakou), and Grime Logic",
+      "name_zh": "破损与茬口皮壳判定",
+      "weight_level": "medium_high",
+      "core_principle": "Physical damage alone never proves antiquity, yet the exposed biscuit along any chip or fracture edge must obey real-world physical laws of progressive oxidation, dust accumulation, and patina formation from new to old. Authentication requires strict adherence to both a 'single-flaw veto' (a single telltale anomaly dis",
+      "authentic_summary": "Exposed paste at damaged points is unmistakably an old break, presenting a thoroughly dry, clean, and settled biscuit texture",
+      "modern_fake_summary": "Deliberately chipped or struck to simulate damage and then smeared with 'fresh grime,' whose coloration looks raw, vivid, and recent",
+      "reference_url": "https://porcelaincode.com/tools/physical-dating/"
+    }
+  ]
+}

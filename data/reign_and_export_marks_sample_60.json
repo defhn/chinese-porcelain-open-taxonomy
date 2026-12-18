@@ -1,12 +1,12 @@
 {
   "source": "PorcelainCode.com",
   "license": "CC-BY-4.0",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "record_count": 60,
   "interactive_portal": "https://porcelaincode.com",
   "records": [
     {
-      "id": "SAMPLE-001",
+      "id": "MARK-001",
       "category": "imperial_reign_mark",
       "mark_zh": "景德年制",
       "era_zh": "北宋景德",
@@ -16,7 +16,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-002",
+      "id": "MARK-002",
       "category": "imperial_reign_mark",
       "mark_zh": "至道元年",
       "era_zh": "北宋至道元年",
@@ -26,7 +26,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-003",
+      "id": "MARK-003",
       "category": "imperial_reign_mark",
       "mark_zh": "明道元年",
       "era_zh": "北宋明道元年",
@@ -36,7 +36,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-004",
+      "id": "MARK-004",
       "category": "imperial_reign_mark",
       "mark_zh": "治平款",
       "era_zh": "北宋治平",
@@ -46,7 +46,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-005",
+      "id": "MARK-005",
       "category": "imperial_reign_mark",
       "mark_zh": "至正十一年七月二十九日河东陈家翔造",
       "era_zh": "元至正十一年",
@@ -56,7 +56,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-006",
+      "id": "MARK-006",
       "category": "imperial_reign_mark",
       "mark_zh": "信州路玉山县顺城乡德教里荆塘社，奉献弟子张文进喜舍香炉花瓶一副，祈保合家清吉、子女平安。至正十一年四月良辰谨记，星源殿胡净一元帅打供",
       "era_zh": "元至正十一年",
@@ -66,7 +66,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-007",
+      "id": "MARK-007",
       "category": "imperial_reign_mark",
       "mark_zh": "至正年制",
       "era_zh": "元至正（明嘉靖至万历仿）",
@@ -76,7 +76,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-008",
+      "id": "MARK-008",
       "category": "imperial_reign_mark",
       "mark_zh": "天顺年造",
       "era_zh": "元天顺 / 明天顺（时代存争议）",
@@ -86,7 +86,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-009",
+      "id": "MARK-009",
       "category": "imperial_reign_mark",
       "mark_zh": "大明洪武年制",
       "era_zh": "明洪武",
@@ -96,7 +96,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-010",
+      "id": "MARK-010",
       "category": "imperial_reign_mark",
       "mark_zh": "永乐年制",
       "era_zh": "明永乐",
@@ -106,7 +106,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-011",
+      "id": "MARK-011",
       "category": "imperial_reign_mark",
       "mark_zh": "永乐元年 / 永乐四年",
       "era_zh": "明永乐",
@@ -116,7 +116,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-012",
+      "id": "MARK-012",
       "category": "imperial_reign_mark",
       "mark_zh": "大明宣德年制 / 宣德年制",
       "era_zh": "明宣德",
@@ -126,7 +126,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-013",
+      "id": "MARK-013",
       "category": "imperial_reign_mark",
       "mark_zh": "大明成化年制 / 大明成化年造",
       "era_zh": "明成化",
@@ -136,7 +136,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-014",
+      "id": "MARK-014",
       "category": "imperial_reign_mark",
       "mark_zh": "大明弘治年制 / 弘治年制 / 弘治年造",
       "era_zh": "明弘治",
@@ -146,7 +146,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-015",
+      "id": "MARK-015",
       "category": "imperial_reign_mark",
       "mark_zh": "正德年制 / 大明正德年制 / 正德年造",
       "era_zh": "明正德",
@@ -156,7 +156,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-016",
+      "id": "MARK-016",
       "category": "imperial_reign_mark",
       "mark_zh": "大明嘉靖年制 / 大明嘉靖年造",
       "era_zh": "明嘉靖",
@@ -166,7 +166,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-017",
+      "id": "MARK-017",
       "category": "imperial_reign_mark",
       "mark_zh": "大明隆庆年造 / 大明隆庆年制 / 隆庆年造",
       "era_zh": "明隆庆",
@@ -176,7 +176,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-018",
+      "id": "MARK-018",
       "category": "imperial_reign_mark",
       "mark_zh": "大明万历年制 / 万历年造 / 大明万历年造",
       "era_zh": "明万历",
@@ -186,7 +186,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-019",
+      "id": "MARK-019",
       "category": "imperial_reign_mark",
       "mark_zh": "天启年制 / 大明天启年造",
       "era_zh": "明天启",
@@ -196,7 +196,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-020",
+      "id": "MARK-020",
       "category": "imperial_reign_mark",
       "mark_zh": "大明崇祯年制",
       "era_zh": "明崇祯",
@@ -206,7 +206,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-021",
+      "id": "MARK-021",
       "category": "imperial_reign_mark",
       "mark_zh": "大清顺治年制 / 顺治年制",
       "era_zh": "清顺治",
@@ -216,7 +216,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-022",
+      "id": "MARK-022",
       "category": "imperial_reign_mark",
       "mark_zh": "大清康熙年制 / 康熙御制",
       "era_zh": "清康熙",
@@ -226,7 +226,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-023",
+      "id": "MARK-023",
       "category": "imperial_reign_mark",
       "mark_zh": "大清雍正年制 / 雍正年制 / 雍正御制",
       "era_zh": "清雍正",
@@ -236,7 +236,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-024",
+      "id": "MARK-024",
       "category": "imperial_reign_mark",
       "mark_zh": "大清乾隆年制 / 乾隆年制",
       "era_zh": "清乾隆",
@@ -246,7 +246,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-025",
+      "id": "MARK-025",
       "category": "imperial_reign_mark",
       "mark_zh": "大清嘉庆年制 / 嘉庆年制",
       "era_zh": "清嘉庆",
@@ -256,7 +256,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-026",
+      "id": "MARK-026",
       "category": "imperial_reign_mark",
       "mark_zh": "大清道光年制 / 道光年制",
       "era_zh": "清道光",
@@ -266,7 +266,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-027",
+      "id": "MARK-027",
       "category": "imperial_reign_mark",
       "mark_zh": "大清咸丰年制",
       "era_zh": "清咸丰",
@@ -276,7 +276,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-028",
+      "id": "MARK-028",
       "category": "imperial_reign_mark",
       "mark_zh": "大清同治年制 / 同治年制",
       "era_zh": "清同治",
@@ -286,7 +286,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-029",
+      "id": "MARK-029",
       "category": "imperial_reign_mark",
       "mark_zh": "大清光绪年制 / 光绪年制",
       "era_zh": "清光绪",
@@ -296,7 +296,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-030",
+      "id": "MARK-030",
       "category": "imperial_reign_mark",
       "mark_zh": "大清宣统年制",
       "era_zh": "清宣统",
@@ -306,7 +306,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-031",
+      "id": "MARK-031",
       "category": "imperial_reign_mark",
       "mark_zh": "弘治丙辰款",
       "era_zh": "明弘治九年（干支款）",
@@ -316,7 +316,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-032",
+      "id": "MARK-032",
       "category": "imperial_reign_mark",
       "mark_zh": "嘉靖辛酉款",
       "era_zh": "明嘉靖四十年（干支款）",
@@ -326,7 +326,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-033",
+      "id": "MARK-033",
       "category": "imperial_reign_mark",
       "mark_zh": "康熙丙午款 / 康熙丁未款 / 康熙丙戌款",
       "era_zh": "清康熙干支款（1666 / 1667 / 1706）",
@@ -336,7 +336,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-034",
+      "id": "MARK-034",
       "category": "imperial_reign_mark",
       "mark_zh": "雍正乙巳款",
       "era_zh": "清雍正三年（干支款）",
@@ -346,7 +346,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-035",
+      "id": "MARK-035",
       "category": "imperial_reign_mark",
       "mark_zh": "乾隆丙午款 / 乾隆甲子款",
       "era_zh": "清乾隆干支款",
@@ -356,7 +356,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-036",
+      "id": "MARK-036",
       "category": "imperial_reign_mark",
       "mark_zh": "道光丙申款 / 咸丰壬子款",
       "era_zh": "晚清道光、咸丰干支款",
@@ -366,7 +366,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-037",
+      "id": "MARK-037",
       "category": "imperial_reign_mark",
       "mark_zh": "大明年造 / 大明年制",
       "era_zh": "明天顺末年至万历（泛国号款）",
@@ -376,7 +376,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-038",
+      "id": "MARK-038",
       "category": "imperial_reign_mark",
       "mark_zh": "大清年制",
       "era_zh": "清康熙、同治至光绪（泛国号款）",
@@ -386,7 +386,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-039",
+      "id": "MARK-039",
       "category": "imperial_reign_mark",
       "mark_zh": "大明洪武年制",
       "era_zh": "明万历 (1573-1619年)",
@@ -396,7 +396,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-040",
+      "id": "MARK-040",
       "category": "imperial_reign_mark",
       "mark_zh": "永乐元年",
       "era_zh": "明永乐元年 (1403年)",
@@ -406,7 +406,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-041",
+      "id": "MARK-041",
       "category": "imperial_reign_mark",
       "mark_zh": "永乐肆年",
       "era_zh": "明永乐四年 (1406年)",
@@ -416,7 +416,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-042",
+      "id": "MARK-042",
       "category": "imperial_reign_mark",
       "mark_zh": "永乐年制",
       "era_zh": "明永乐 (1403-1424年)",
@@ -426,7 +426,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-043",
+      "id": "MARK-043",
       "category": "imperial_reign_mark",
       "mark_zh": "大明永乐年制",
       "era_zh": "清雍正 (1723-1735年)",
@@ -436,7 +436,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-044",
+      "id": "MARK-044",
       "category": "imperial_reign_mark",
       "mark_zh": "大明宣德年制",
       "era_zh": "明宣德 (1426-1435年)",
@@ -446,7 +446,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-045",
+      "id": "MARK-045",
       "category": "imperial_reign_mark",
       "mark_zh": "宣德年制",
       "era_zh": "明宣德 (1426-1435年)",
@@ -456,7 +456,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-046",
+      "id": "MARK-046",
       "category": "imperial_reign_mark",
       "mark_zh": "宣德年造",
       "era_zh": "明嘉靖-万历 (1522-1619年)",
@@ -466,7 +466,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-047",
+      "id": "MARK-047",
       "category": "imperial_reign_mark",
       "mark_zh": "大明宣德年造",
       "era_zh": "明万历 (1573-1619年)",
@@ -476,7 +476,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-048",
+      "id": "MARK-048",
       "category": "imperial_reign_mark",
       "mark_zh": "大明成化年制",
       "era_zh": "明成化 (1465-1487年)",
@@ -486,7 +486,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-049",
+      "id": "MARK-049",
       "category": "imperial_reign_mark",
       "mark_zh": "大明成化年造",
       "era_zh": "明成化 (1465-1487年)",
@@ -496,7 +496,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-050",
+      "id": "MARK-050",
       "category": "imperial_reign_mark",
       "mark_zh": "成化年制",
       "era_zh": "明嘉靖至清乾隆 (1522-1795年)",
@@ -506,7 +506,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-051",
+      "id": "MARK-051",
       "category": "imperial_reign_mark",
       "mark_zh": "成化年造",
       "era_zh": "明嘉靖至民国 (1522-1948年)",
@@ -516,7 +516,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-052",
+      "id": "MARK-052",
       "category": "imperial_reign_mark",
       "mark_zh": "成化",
       "era_zh": "清康熙 (1662-1722年)",
@@ -526,7 +526,7 @@
       "reference_url": "https://porcelaincode.com/marks/lookup/"
     },
     {
-      "id": "SAMPLE-053",
+      "id": "MARK-053",
       "category": "export_tariff_stamp",
       "mark_zh": "CHINA (English stamp)",
       "era_zh": "清光绪十七年至民国十年",
@@ -536,7 +536,7 @@
       "reference_url": "https://porcelaincode.com/marks/red-seal-and-export-marks/"
     },
     {
-      "id": "SAMPLE-054",
+      "id": "MARK-054",
       "category": "export_tariff_stamp",
       "mark_zh": "MADE IN CHINA (English stamp)",
       "era_zh": "民国十年以后",
@@ -546,7 +546,7 @@
       "reference_url": "https://porcelaincode.com/marks/red-seal-and-export-marks/"
     },
     {
-      "id": "SAMPLE-055",
+      "id": "MARK-055",
       "category": "export_tariff_stamp",
       "mark_zh": "DECORATED IN HONG KONG",
       "era_zh": "香港彩瓷（1950–1980年代）",
@@ -556,7 +556,7 @@
       "reference_url": "https://porcelaincode.com/marks/macau-and-hong-kong-export/"
     },
     {
-      "id": "SAMPLE-056",
+      "id": "MARK-056",
       "category": "export_tariff_stamp",
       "mark_zh": "H.F.P. / DECORATED IN MACAU",
       "era_zh": "澳门彩瓷（1960–1990年代）",
@@ -566,7 +566,7 @@
       "reference_url": "https://porcelaincode.com/marks/macau-and-hong-kong-export/"
     },
     {
-      "id": "SAMPLE-057",
+      "id": "MARK-057",
       "category": "symbolic_mark",
       "mark_zh": "双蓝圈（空心双圈）",
       "era_zh": "清康熙中期（1677–1683禁款期）",
@@ -576,7 +576,7 @@
       "reference_url": "https://porcelaincode.com/marks/blue-circle-double-ring/"
     },
     {
-      "id": "SAMPLE-058",
+      "id": "MARK-058",
       "category": "symbolic_mark",
       "mark_zh": "艾叶款（Artemisia Leaf）",
       "era_zh": "清康熙",
@@ -586,23 +586,23 @@
       "reference_url": "https://porcelaincode.com/marks/blue-circle-double-ring/"
     },
     {
-      "id": "SAMPLE-059",
+      "id": "MARK-059",
       "category": "imperial_reign_mark",
       "mark_zh": "康熙年制（四字楷书）",
       "era_zh": "清康熙（及光绪大量寄托仿款）",
       "era_en": "Kangxi 4-Character Mark (High 19th-Century Revival Risk)",
       "script_style": "Underglaze blue regular script (kaishu)",
-      "apocryphal_note": "Over 90% of estate pieces bearing 4-character Kangxi marks are 1875–1908 Guangxu revivals; verify foot-rim double-channel (niqiu bei / shuangquanzu) and cobalt sheen.",
+      "apocryphal_note": "Over 90% of estate pieces bearing 4-character Kangxi marks are 1875–1908 Guangxu revivals; verify foot-rim double-channel and cobalt sheen.",
       "reference_url": "https://porcelaincode.com/marks/kangxi-4-character-mark/"
     },
     {
-      "id": "SAMPLE-060",
+      "id": "MARK-060",
       "category": "imperial_reign_mark",
       "mark_zh": "大清乾隆年制（红彩篆书）",
       "era_zh": "清乾隆（及20世纪大量红印仿款）",
       "era_en": "Qianlong 6-Character Red Seal Mark (High Reproduction Risk)",
       "script_style": "Overglaze iron-red seal script (zhuanshu)",
-      "apocryphal_note": "Only ~8% of auction lots bearing Qianlong marks are period (1736–1795); check under 10x loupe for flat rubber-stamp ink vs. hand-brushed calligraphic strokes.",
+      "apocryphal_note": "Only ~8% of auction lots bearing Qianlong marks are period (1736–1795); check under 10x loupe for flat rubber-stamp ink vs. hand-brushed strokes.",
       "reference_url": "https://porcelaincode.com/marks/qianlong-mark-authentic-vs-fake/"
     }
   ]

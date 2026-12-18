@@ -1,7 +1,7 @@
 {
-  "title": "Chinese Porcelain Open Taxonomy: Ming–Qing Marks Sample, Export Wares, Western Vessel Shapes & 111 Auspicious Rebus Index (v1.0.0)",
+  "title": "Chinese Porcelain Open Taxonomy (v1.1.0): 6-Vertical Bilingual Reference Dataset for Marks, Physical Authentication, Export Wares, Vessel Shapes, Motifs/Rebuses & Museum Benchmarks",
   "upload_type": "dataset",
-  "description": "Structured bilingual (English/Chinese) open reference dataset compiled by PorcelainCode (https://porcelaincode.com) covering 60 benchmark Ming-Qing reign and US Tariff export marks, 16 Chinese export ware categories (Kraak, Canton Famille Rose, Armorial, Chinese Imari, Grisaille, Clobbered), 22 Western custom export vessel shapes, and 111 traditional Chinese porcelain auspicious rebus (homophone pun) combinations. Designed for art historians, museum catalogers, collectors, and digital humanities researchers.",
+  "description": "Structured bilingual (English/Chinese) open reference dataset (430 records across 9 CSV/JSON tables) compiled by PorcelainCode (https://porcelaincode.com) covering all 6 core verticals of Chinese antique ceramic scholarship: (1) 60 benchmark Ming-Qing imperial & US Tariff export marks; (2) 14 non-mark physical authentication checkpoints & 14-point Kangxi vs. Guangxu revival matrix; (3) 16 export ware categories & 17 cobalt/glaze classifications; (4) 22 Western custom export vessel shapes; (5) 151 Chinese porcelain motifs & 111 auspicious rebus homophone puns; (6) 25 flagship Yuan/Ming/Qing museum blue-and-white specimen benchmarks.",
   "creators": [
     {
       "name": "PorcelainCode Curatorial Archive",
@@ -11,12 +11,13 @@
   "keywords": [
     "Chinese porcelain",
     "Chinese ceramic marks",
+    "porcelain authentication",
     "Ming dynasty ceramics",
     "Qing dynasty ceramics",
     "export porcelain",
     "Kraak porcelain",
+    "Chinese motifs",
     "auspicious rebus",
-    "art history",
     "digital humanities"
   ],
   "license": "cc-by-4.0",
@@ -29,6 +30,26 @@
     },
     {
       "identifier": "https://porcelaincode.com/marks/lookup/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://porcelaincode.com/tools/physical-dating/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://porcelaincode.com/motifs/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://porcelaincode.com/wares/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://porcelaincode.com/archive/",
       "relation": "isDerivedFrom",
       "scheme": "url"
     }
