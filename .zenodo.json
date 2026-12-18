@@ -1,0 +1,36 @@
+{
+  "title": "Chinese Porcelain Open Taxonomy: Ming–Qing Marks Sample, Export Wares, Western Vessel Shapes & 111 Auspicious Rebus Index (v1.0.0)",
+  "upload_type": "dataset",
+  "description": "Structured bilingual (English/Chinese) open reference dataset compiled by PorcelainCode (https://porcelaincode.com) covering 60 benchmark Ming-Qing reign and US Tariff export marks, 16 Chinese export ware categories (Kraak, Canton Famille Rose, Armorial, Chinese Imari, Grisaille, Clobbered), 22 Western custom export vessel shapes, and 111 traditional Chinese porcelain auspicious rebus (homophone pun) combinations. Designed for art historians, museum catalogers, collectors, and digital humanities researchers.",
+  "creators": [
+    {
+      "name": "PorcelainCode Curatorial Archive",
+      "affiliation": "PorcelainCode (https://porcelaincode.com)"
+    }
+  ],
+  "keywords": [
+    "Chinese porcelain",
+    "Chinese ceramic marks",
+    "Ming dynasty ceramics",
+    "Qing dynasty ceramics",
+    "export porcelain",
+    "Kraak porcelain",
+    "auspicious rebus",
+    "art history",
+    "digital humanities"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://porcelaincode.com",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://porcelaincode.com/marks/lookup/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

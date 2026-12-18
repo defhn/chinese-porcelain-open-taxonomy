@@ -1,0 +1,169 @@
+{
+  "source": "PorcelainCode.com",
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "record_count": 16,
+  "interactive_portal": "https://porcelaincode.com",
+  "records": [
+    {
+      "id": "WARE-01",
+      "slug": "yangqi-custom-foreign-style-export-porcelain",
+      "name_en": "Yangqi (Custom Foreign-Style Export Porcelain)",
+      "name_zh": "洋器",
+      "peak_eras": "Qing dynasty, from the lifting of the maritime ban in the 23rd year of Kangxi (1684) through the Qianlong reign and mid-to-late Qing",
+      "summary": "A collective trade term for Jingdezhen porcelain produced specifically for European and other overseas markets during the Qing dynasty, blending Chinese artistry with European aesthetics. These wares fall into three main categories: European forms with Chinese decoration; Chinese forms with European decorative motifs; and pieces combining both European forms and European-style decoration.",
+      "identification_tips": "Identify by pairing Western utilitarian forms (such as soup tureens, milk jugs, sauceboats, mugs, and hot-water plates) with hybrid Sino-European painted enamel techniques.",
+      "reference_url": "https://porcelaincode.com/wares/yangqi-custom-foreign-style-export-porcelain/"
+    },
+    {
+      "id": "WARE-02",
+      "slug": "chinese-imari-porcelain",
+      "name_en": "Chinese Imari Porcelain",
+      "name_zh": "中式伊万里瓷",
+      "peak_eras": "Qing dynasty, Kangxi, Yongzheng, and Qianlong reigns (late 17th to 18th century)",
+      "summary": "When mid-17th-century warfare during the Ming-Qing transition disrupted Chinese maritime trade, kilns in Arita, Japan, produced large quantities of Jingdezhen-style porcelains exported via the port of Imari (12 kilometers northwest of Arita), earning the name 'Imari ware' in Europe. After Emperor Kangxi lifted the maritime ban, Jingdezhen potters adapted and imitated these popular Imari wares for the European export market.",
+      "identification_tips": "Characterized by underglaze cobalt blue combined with overglaze iron-red and gilt (the classic Chinese Imari palette); during the Qianlong period, brown enamels, wucai, or famille rose were occasionally incorporated. Common motifs include floral sprays, prunus and bamboo, pine and bamboo, willow trees, radishes, court ladies, landscapes, and fan-shaped reserves.",
+      "reference_url": "https://porcelaincode.com/wares/chinese-imari-porcelain/"
+    },
+    {
+      "id": "WARE-03",
+      "slug": "kraak-porcelain",
+      "name_en": "Kraak Porcelain",
+      "name_zh": "克拉克瓷",
+      "peak_eras": "Originated in the Ming Wanli reign, continuing through the Qing Kangxi, Yongzheng, and Qianlong periods",
+      "summary": "Archetypal early Chinese blue-and-white porcelain exported to Europe, named after the Portuguese ocean-going merchant vessels called 'carracks' (rendered as 'Kraak' by the Dutch) that first transported them. Blue-and-white dishes are the most representative form, though Chinese Imari palettes (underglaze blue with iron-red and gilt) also appear in the Qing dynasty.",
+      "identification_tips": "Dishes typically feature circular or barbed foliate rims. A central medallion depicts primary motifs (flower baskets, floral sprays, birds and flowers, official rank allegories, figures, or landscapes), framed around the cavetto and everted rim by six, eight, twelve, or more radiating fan-, oval-, or lotus-petal-shaped panels enclosing precious emblems and floral designs.",
+      "reference_url": "https://porcelaincode.com/wares/kraak-porcelain/"
+    },
+    {
+      "id": "WARE-04",
+      "slug": "canton-famille-rose-guangcai-export-porcelain",
+      "name_en": "Canton Famille Rose / Guangcai Export Porcelain",
+      "name_zh": "广彩外销瓷",
+      "peak_eras": "Qing dynasty, Yongzheng and Qianlong reigns through Daoguang and the late Qing",
+      "summary": "Vibrant, opulent overglaze-enamelled wares developed specifically for the export trade, frequently enriched with gilding. Widely used to depict Chinese 'Mandarin' court and domestic scenes, traditional figures in landscapes, European-style florals, Western figures and landscapes, port views, and European family coats of arms.",
+      "identification_tips": "The texture and palette of the overglaze enamels differ noticeably from domestic Jingdezhen famille rose; look for reserved panels with Mandarin figures, compositions copied after Western prints, and bespoke heraldic shields.",
+      "reference_url": "https://porcelaincode.com/wares/canton-famille-rose-guangcai-export-porcelain/"
+    },
+    {
+      "id": "WARE-05",
+      "slug": "encre-de-chine-grisaille-export-porcelain",
+      "name_en": "Encre de Chine / Grisaille Export Porcelain",
+      "name_zh": "墨彩（及墨彩矾红描金）外销瓷",
+      "peak_eras": "Qing dynasty, Yongzheng and Qianlong reigns",
+      "summary": "Decorated primarily in black and gray overglaze enamels (grisaille, or encre de Chine), frequently accented with iron-red and gilding—a medium ideally suited for replicating the fine linework and chiaroscuro shading of European copperplate engravings.",
+      "identification_tips": "Subjects commonly include European figures, Western mythological and religious scenes, coats of arms, or Chinese landscapes, all rendered with the unmistakable graphic quality of Western copperplate engravings.",
+      "reference_url": "https://porcelaincode.com/wares/encre-de-chine-grisaille-export-porcelain/"
+    },
+    {
+      "id": "WARE-06",
+      "slug": "armorial-porcelain",
+      "name_en": "Armorial Porcelain",
+      "name_zh": "纹章瓷",
+      "peak_eras": "Qing dynasty, Yongzheng, Qianlong, Jiaqing, and Daoguang reigns (peaking in the 18th century)",
+      "summary": "Bespoke export porcelains commissioned with the coats of arms (heraldic shields) of Western nations, cities, regiments, noble families, or trading companies. Ordered under strict specifications for investitures, weddings, and aristocratic celebrations as symbols of honor and authority.",
+      "identification_tips": "Coats of arms are most often placed at the center of plates, though they also appear on rims or on the bodies of cups, vases, and teapots, frequently paired with Canton-style florals, geometric borders, gilded blue-and-white wucai, or grisaille with iron-red and gilt.",
+      "reference_url": "https://porcelaincode.com/wares/armorial-porcelain/"
+    },
+    {
+      "id": "WARE-07",
+      "slug": "clobbered-european-decorated-and-ormolu-mounted-chinese-porc",
+      "name_en": "Clobbered / European-Decorated and Ormolu-Mounted Chinese Porcelain",
+      "name_zh": "欧洲彩饰瓷（欧洲加彩与镶嵌瓷）",
+      "peak_eras": "Qing dynasty (re-decorated or mounted in Europe, 17th to 19th century)",
+      "summary": "Chinese export white wares or blue-and-white porcelains embellished by European artisans upon arrival to suit local tastes. One category ('clobbered' ware) involves adding overglaze red, green, and gilt enamels over plain glaze or existing underglaze-blue designs to imitate wucai or famille rose (either masking firing flaws or catering to new fashions); the other features gilt-bronze (ormolu) or precious metal mounts, sometimes repurposing the vessel entirely (such as converting vases into lamps).",
+      "identification_tips": "The porcelain body, glaze, and underglaze blue exhibit authentic Jingdezhen traits, whereas the overglaze red, green, and gold additions display distinctly European brushwork and low-temperature muffle-kiln firing characteristics, or incorporate Western metalwork mounts.",
+      "reference_url": "https://porcelaincode.com/wares/clobbered-european-decorated-and-ormolu-mounted-chinese-porc/"
+    },
+    {
+      "id": "WARE-08",
+      "slug": "canton-famille-rose-guangcai-ware",
+      "name_en": "Canton Famille Rose / Guangcai Ware",
+      "name_zh": "广彩（广州织金彩瓷）",
+      "peak_eras": "Qing dynasty (late Kangxi, Yongzheng, and Qianlong reigns through the 19th century)",
+      "summary": "Fired as plain white glazed porcelain blanks in Jingdezhen and transported overland and by waterway to Guangzhou (Canton), where local decorators painted and refired them in muffle kilns tailored to Western market demands (corresponding to exhibits Nos. 15-20, 53-66, 79-91, and 94-104 referenced in the source text). Frequently decorated with bespoke motifs including Western coats of arms, views of the foreign factories (hongs), and the American eagle and flag.",
+      "identification_tips": "Potted as white blanks in Jingdezhen, while the enamels and brushwork reflect the export-painting style of Guangzhou's Thirteen Factories—marked by rich, densely applied colors, sumptuous gilt-ground patterns, and reserved panels with Western subjects.",
+      "reference_url": "https://porcelaincode.com/wares/canton-famille-rose-guangcai-ware/"
+    },
+    {
+      "id": "WARE-09",
+      "slug": "clobbered-porcelain-european-decorated-chinese-porcelain",
+      "name_en": "clobbered Porcelain / European-Decorated Chinese Porcelain",
+      "name_zh": "欧洲加彩中国瓷器",
+      "peak_eras": "Late 17th to 18th century",
+      "summary": "Fired in Jingdezhen as undecorated white blanks or sparsely painted blue-and-white wares, then shipped to Europe to be over-decorated in enamels and refired by Dutch, German, or English artisans (Hausmaler) to suit local tastes (corresponding to catalogue nos. 105-125 in the source text).",
+      "identification_tips": "The paste and glaze exhibit classic Qing-dynasty Jingdezhen characteristics, whereas the palette, brushwork, and compositional style of the low-fired overglaze enamels are unmistakably European.",
+      "reference_url": "https://porcelaincode.com/wares/clobbered-porcelain-european-decorated-chinese-porcelain/"
+    },
+    {
+      "id": "WARE-10",
+      "slug": "chinese-imari",
+      "name_en": "Chinese Imari",
+      "name_zh": "中国伊万里（融合西方式样彩瓷）",
+      "peak_eras": "Late Kangxi to early Qianlong periods, Qing dynasty (first half of the 18th century)",
+      "summary": "Known as 'Chinese Imari' (rendered literally as 'Chinese form' in the source text), these utilitarian export wares were commissioned by European East India Companies to adapt porcelain for daily Dutch and English domestic life, blending traditional Chinese forms and motifs with Western shapes and an Imari-style palette inspired by Japanese porcelain.",
+      "identification_tips": "Characterized by a distinctive palette of underglaze cobalt blue, overglaze iron-red, and gilt, predominantly potted as Western-style dinner and tea services or garniture sets.",
+      "reference_url": "https://porcelaincode.com/wares/chinese-imari/"
+    },
+    {
+      "id": "WARE-11",
+      "slug": "european-metal-mounted-chinese-porcelain",
+      "name_en": "European Metal-Mounted Chinese Porcelain",
+      "name_zh": "欧洲加镶金属座/改装外销瓷",
+      "peak_eras": "16th to 18th century",
+      "summary": "Prized by European royalty and aristocracy as 'white gold,' Chinese bowls, vases, and brushpots were fitted with gold, silver, or ormolu (gilt-bronze) bases, twin handles, covers, and chains (e.g., catalogue nos. 126, 128). In other instances, Chinese brushpots were mounted with handles to serve as wine coolers, fishbowls were repurposed as jardinières, and vases or jars were drilled and converted into water cisterns or lighting fixtures (e.g., catalogue nos. 129, 130).",
+      "identification_tips": "The porcelain bodies are authentic Ming or Qing Jingdezhen wares, embellished at the rim, foot, or body with Baroque or Rococo metal mounts crafted by European goldsmiths and silversmiths, occasionally showing drilled holes from historical conversion.",
+      "reference_url": "https://porcelaincode.com/wares/european-metal-mounted-chinese-porcelain/"
+    },
+    {
+      "id": "WARE-12",
+      "slug": "chine-de-commande-custom-ordered-armorial-porcelain",
+      "name_en": "Chine de Commande / Custom-Ordered & Armorial Porcelain",
+      "name_zh": "来样订烧瓷（含纹章瓷与铭文瓷）",
+      "peak_eras": "Zhengde / Jiajing periods, Ming dynasty (from 1516) to the 19th century, Qing dynasty",
+      "summary": "Commissioned by European or Islamic merchants who supplied wooden models, glassware, silver, pewter, ceramic prototypes, or colored engravings and drawings, stipulating exact dimensions, forms, and designs in contracts to be faithfully executed in Jingdezhen or Guangzhou (Canton). Encompasses personalized armorial services for European royalty and nobility, wares bearing inscriptions in foreign scripts, and pieces decorated with religious or mythological scenes.",
+      "identification_tips": "Shapes frequently derive directly from European metalwork or wooden models, while decorations faithfully transcribe Western copperplate engravings, family coats of arms, or foreign inscriptions—with early examples occasionally displaying charming misinterpretations of Western perspective or lettering by Chinese painters.",
+      "reference_url": "https://porcelaincode.com/wares/chine-de-commande-custom-ordered-armorial-porcelain/"
+    },
+    {
+      "id": "WARE-13",
+      "slug": "chine-de-commande-custom-ordered-export-porcelain-special-co",
+      "name_en": "Chine de Commande (Custom-Ordered Export Porcelain / Special Commission Porcelain)",
+      "name_zh": "订烧瓷（订烧中国瓷）",
+      "peak_eras": "17th to 18th century",
+      "summary": "Specially commissionedchine de commande tailored to European merchants' specifications and Western consumer tastes. Forms were adapted to Western domestic needs, and decorations strictly copied customer-supplied prints, drawings, or models—including Western Chinoiserie fantasies, European figures, Biblical and mythological subjects, bespoke patterns by European designers, and family coats of arms. Rich in variety and highly distinctive, yet produced in relatively small quantities due to high costs and lengthy turnaround times spanning across shipping seasons.",
+      "identification_tips": "Potted predominantly in bespoke Western forms (yangqi), with painted decoration often exhibiting cross-hatching typical of Western copperplate engravings, inscriptions in European languages (Portuguese, Dutch, French, German, or English), or direct attribution to known European design drafts (such as those by Cornelis Pronk).",
+      "reference_url": "https://porcelaincode.com/wares/chine-de-commande-custom-ordered-export-porcelain-special-co/"
+    },
+    {
+      "id": "WARE-14",
+      "slug": "chinese-armorial-porcelain",
+      "name_en": "Chinese Armorial Porcelain",
+      "name_zh": "纹章瓷（徽章瓷）",
+      "peak_eras": "Originated in the 16th century, flourishing in the 18th century (with the Neoclassical style prevailing ca. 1780–1800)",
+      "summary": "Prominent display of distinctive coats of arms belonging to European and American nobility, royalty, prominent families, provinces, municipalities, guilds, companies, regiments, or societies. A complete achievement of arms comprises a coronet (denoting peerage rank, such as the distinct British coronets for dukes, marquesses, earls, viscounts, and barons), helm, mantling, escutcheon/shield (typically featuring five tinctures: azure/blue, gules/red, sable/black, vert/green, and purpure/purple), supporters, and a motto scroll; common charges and supporters include lions (most frequent), mythical birds and beasts, dragons, eagles, hounds, and fish.",
+      "identification_tips": "Dating guidelines: 1. Early examples are mostly painted in underglaze blue with a large coat of arms dominating the center of the vessel; later wares favor wucai or famille rose enamels, with smaller coats of arms often shifted to the rim or border. 2. From the mid-18th century onward, three stylistic phases emerge: Baroque (opulent and strictly symmetrical), Rococo (asymmetrical, refined, and lively), and Neoclassical (popular ca. 1780–1800, characterized by restrained, symmetrical compositions with spade-shaped or oval shields).",
+      "reference_url": "https://porcelaincode.com/wares/chinese-armorial-porcelain/"
+    },
+    {
+      "id": "WARE-15",
+      "slug": "blue-and-white-export-porcelain-for-the-islamic-market",
+      "name_en": "Blue-and-White Export Porcelain for the Islamic Market",
+      "name_zh": "伊斯兰市场外销青花瓷",
+      "peak_eras": "Pre-Age of Discovery through the Ming dynasty",
+      "summary": "Primarily exported to Islamic markets in South and West Asia, featuring decorative schemes tailored to local religious and cultural sensibilities, frequently adorned with arabesques, stylized foliage, Arabic Quranic verses, and Persian inscriptions.",
+      "identification_tips": "Look for underglaze blue decoration incorporating scrolling arabesque motifs alongside calligraphic inscriptions in Arabic or Persian script.",
+      "reference_url": "https://porcelaincode.com/wares/blue-and-white-export-porcelain-for-the-islamic-market/"
+    },
+    {
+      "id": "WARE-16",
+      "slug": "chinese-imari-porcelain",
+      "name_en": "Chinese Imari Porcelain",
+      "name_zh": "中国伊万里瓷",
+      "peak_eras": "Kangxi to Qianlong periods, Qing dynasty (late 17th to 18th century)",
+      "summary": "A quintessential export ware category produced in Jingdezhen by adapting foreign (Japanese Imari) decorative styles specifically for overseas markets.",
+      "identification_tips": "Underglaze blue combined with overglaze iron-red and gilt decoration (referenced in the source text's overview of the High Qing era).",
+      "reference_url": "https://porcelaincode.com/wares/chinese-imari-porcelain/"
+    }
+  ]
+}

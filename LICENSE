@@ -1,0 +1,10 @@
+Dual License for Chinese Porcelain Open Taxonomy (PorcelainCode.com)
+
+1. Datasets in /data (CSV / JSON / JSONL):
+   Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+   https://creativecommons.org/licenses/by/4.0/
+   Attribution required: PorcelainCode (https://porcelaincode.com)
+
+2. Code in /scripts:
+   Licensed under the MIT License.
+   Copyright (c) 2026 PorcelainCode.com

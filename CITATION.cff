@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this open Chinese porcelain taxonomy in your research, cataloging, or project, please cite it as below."
+title: "Chinese Porcelain Open Taxonomy: Ming–Qing Marks Sample, Export Wares, Western Vessel Shapes & 111 Auspicious Rebus Index"
+version: 1.0.0
+date-released: 2026-12-18
+url: "https://porcelaincode.com"
+authors:
+  - name: "PorcelainCode Curatorial Archive"
+    website: "https://porcelaincode.com"
+keywords:
+  - chinese porcelain
+  - ceramic epigraphy
+  - reign marks
+  - ming dynasty
+  - qing dynasty
+  - export porcelain
+  - kraak ware
+  - chinese rebus iconography
+  - digital humanities
+license: CC-BY-4.0

@@ -1,0 +1,207 @@
+{
+  "source": "PorcelainCode.com",
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "record_count": 22,
+  "interactive_portal": "https://porcelaincode.com",
+  "records": [
+    {
+      "id": "SHAPE-01",
+      "slug": "sauceboat",
+      "name_en": "Sauceboat",
+      "name_zh": "船形调味壶",
+      "usage": "Boat-shaped tableware vessel (sauce boat) for serving sauces and gravies in Western dining",
+      "size_notes": "For example, No. 003 Qianlong blue-and-white sauce boat with pine and crane design: H. 13 cm, base L. 9.2 cm, base W. 6.8 cm",
+      "reference_url": "https://porcelaincode.com/shapes/sauceboat/"
+    },
+    {
+      "id": "SHAPE-02",
+      "slug": "soup-tureen-octagonal-oval-or-round",
+      "name_en": "Soup Tureen (Octagonal, Oval, or Round)",
+      "name_zh": "汤盆（八方汤盆、长圆汤盆、圆形汤盆）",
+      "usage": "Large covered vessel (soup tureen) for serving soups and stews at a Western dining table",
+      "size_notes": "For example, No. 005 octagonal tureen: overall H. 22 cm, rim L. 29.6 cm, rim W. 21.9 cm; No. 009 circular tureen: overall H. 18 cm, rim diam. 22.9 cm; No. 051 oval tureen: overall H. 27 cm, rim L. 28.6 cm, rim W. 20.7 cm",
+      "reference_url": "https://porcelaincode.com/shapes/soup-tureen-octagonal-oval-or-round/"
+    },
+    {
+      "id": "SHAPE-03",
+      "slug": "reticulated-pierced-rim-plate-or-fruit-basket",
+      "name_en": "Reticulated / Pierced Rim Plate or Fruit Basket",
+      "name_zh": "镂空花口盘 / 镂空果盘",
+      "usage": "Western-style dish or basket with a reticulated (pierced) rim for serving fruit or desserts",
+      "size_notes": "For example, No. 002: rim diam. 23.2 cm; No. 004 reticulated barbed-rim oval dish: rim L. 24.4 cm, rim W. 22 cm; No. 007 reticulated fruit basket: rim L. 25 cm, rim W. 21.6 cm",
+      "reference_url": "https://porcelaincode.com/shapes/reticulated-pierced-rim-plate-or-fruit-basket/"
+    },
+    {
+      "id": "SHAPE-04",
+      "slug": "oval-platter-lobed-oval-platter-octagonal-oblong-platter",
+      "name_en": "Oval Platter / Lobed Oval Platter / Octagonal Oblong Platter",
+      "name_zh": "长圆盘 / 花口长圆盘 / 八方长盘",
+      "usage": "Large serving dish (platter) for presenting main courses or carving in Western dining",
+      "size_notes": "For example, No. 049 oval platter: rim L. 34.5 cm; No. 050 barbed-rim oval platter: rim L. 42.5 cm, rim W. 36.5 cm; No. 052 octagonal oblong platter: rim L. 41.4 cm, rim W. 34 cm",
+      "reference_url": "https://porcelaincode.com/shapes/oval-platter-lobed-oval-platter-octagonal-oblong-platter/"
+    },
+    {
+      "id": "SHAPE-05",
+      "slug": "milk-jug-creamer",
+      "name_en": "Milk Jug / Creamer",
+      "name_zh": "奶壶",
+      "usage": "Small ewer (milk jug or creamer) for serving milk or cream as part of a Western tea or coffee service",
+      "size_notes": "For example, No. 074 Qianlong grisaille (mocai) and iron-red milk jug with European figures: H. 10.1 cm, rim diam. 3.8 cm, base diam. 3.7 cm",
+      "reference_url": "https://porcelaincode.com/shapes/milk-jug-creamer/"
+    },
+    {
+      "id": "SHAPE-06",
+      "slug": "cup-and-saucer-set-including-leaf-shaped-cup-and-saucer",
+      "name_en": "Cup and Saucer Set (including Leaf-Shaped Cup and Saucer)",
+      "name_zh": "碟、杯（配套茶杯与托碟 / 叶形碟杯）",
+      "usage": "Matching cup and saucer sets designed specifically for European tea and coffee drinking",
+      "size_notes": "Circular saucers typically measure 9.2–14.2 cm in rim diameter, with cups 2.9–6.4 cm high; No. 018 leaf-shaped saucer: rim L. 18.8 cm, overall cup H. 8.2 cm",
+      "reference_url": "https://porcelaincode.com/shapes/cup-and-saucer-set-including-leaf-shaped-cup-and-saucer/"
+    },
+    {
+      "id": "SHAPE-07",
+      "slug": "two-handled-cup-caudle-cup",
+      "name_en": "Two-Handled Cup / Caudle Cup",
+      "name_zh": "双耳杯",
+      "usage": "Western-style two-handled drinking cup (caudle cup or loving cup)",
+      "size_notes": "For example, No. 016 Qianlong Canton-enameled (Guangcai) two-handled cup with figural design: H. 10.6 cm, rim diam. 8.8 cm, base diam. 5.3 cm",
+      "reference_url": "https://porcelaincode.com/shapes/two-handled-cup-caudle-cup/"
+    },
+    {
+      "id": "SHAPE-08",
+      "slug": "mug-tankard",
+      "name_en": "Mug / Tankard",
+      "name_zh": "马克杯",
+      "usage": "European-style cylindrical or slightly flared single-handled mug or tankard for beer, ale, or tea",
+      "size_notes": "For example, No. 019: H. 11.3 cm, rim diam. 8.8 cm; No. 029: H. 15.5 cm, rim diam. 10.2 cm",
+      "reference_url": "https://porcelaincode.com/shapes/mug-tankard/"
+    },
+    {
+      "id": "SHAPE-09",
+      "slug": "fan-shaped-dish",
+      "name_en": "Fan-Shaped Dish",
+      "name_zh": "扇形盘",
+      "usage": "Shaped export dinner or display plates influenced by Japanese Imari prototypes.",
+      "size_notes": "Cf. No. 036, a Qianlong period underglaze-blue and famille rose fan-shaped dish decorated with flowers and butterflies.",
+      "reference_url": "https://porcelaincode.com/shapes/fan-shaped-dish/"
+    },
+    {
+      "id": "SHAPE-10",
+      "slug": "hot-water-plate-warming-dish",
+      "name_en": "Hot Water Plate / Warming Dish",
+      "name_zh": "暖盘",
+      "usage": "Specialised Western-style hot-water plates featuring a hollow double-walled reservoir filled with hot water to keep food warm.",
+      "size_notes": "Cf. No. 092, a Jiaqing period underglaze-blue, enamelled, and gilt armorial and floral hot-water plate.",
+      "reference_url": "https://porcelaincode.com/shapes/hot-water-plate-warming-dish/"
+    },
+    {
+      "id": "SHAPE-11",
+      "slug": "sample-plate-pattern-selection-dish",
+      "name_en": "Sample Plate / Pattern Selection Dish",
+      "name_zh": "样盘",
+      "usage": "Physical pattern catalogues specially commissioned by Canton (Guangzhou) hong merchants or porcelain dealers for foreign buyers to select decorative schemes; once chosen, bulk bespoke orders were dispatched to Jingdezhen.",
+      "size_notes": "The rim border is divided into four equal quadrants, each painted with a distinct enamelled and gilt border pattern in varying palettes and styles.",
+      "reference_url": "https://porcelaincode.com/shapes/sample-plate-pattern-selection-dish/"
+    },
+    {
+      "id": "SHAPE-12",
+      "slug": "double-single-butter-dishes-covered-butter-tub-with-stand",
+      "name_en": "Double & Single Butter Dishes / Covered Butter Tub with Stand",
+      "name_zh": "双层黄油碟 / 单层黄油碟 / 黄油盒与托盘",
+      "usage": "Dedicated vessels for serving butter at the Western dining table (Dutch VOC records of 1620 list orders for 12,000 pieces each; in 1746, the Swedish East Indiaman Freden carried 239 butter tub sets and dishes).",
+      "size_notes": "Produced as single-tiered dishes, double-tiered dishes, or matching covered butter tubs with stands.",
+      "reference_url": "https://porcelaincode.com/shapes/double-single-butter-dishes-covered-butter-tub-with-stand/"
+    },
+    {
+      "id": "SHAPE-13",
+      "slug": "shaving-basin-barbers-bowl",
+      "name_en": "Shaving Basin / Barber's Bowl",
+      "name_zh": "剔须盘（胡须盘）",
+      "usage": "Dedicated shaving and washing basins for European gentlemen (recorded in the 1698 cargo of the French ship Amphitrite).",
+      "size_notes": "Entirely European in form, typically featuring a crescent-shaped indentation on the wide rim to fit comfortably against the neck.",
+      "reference_url": "https://porcelaincode.com/shapes/shaving-basin-barbers-bowl/"
+    },
+    {
+      "id": "SHAPE-14",
+      "slug": "sauceboat-helmet-shaped-ewer-creamer",
+      "name_en": "Sauceboat & Helmet-Shaped Ewer / Creamer",
+      "name_zh": "船形或头盔形调味瓶（酱汁船/奶缸）",
+      "usage": "Vessels for serving gravies, sauces, condiments, or cream at the Western table (corresponding to exhibit groups Nos. 03, 05, 08, 16-20, 29, 51, 72, and 74).",
+      "size_notes": "Modeled after European silver prototypes in boat-shaped (sauceboat) or inverted helmet-shaped (ewers/jugs) forms, fitted with pouring spouts and handles.",
+      "reference_url": "https://porcelaincode.com/shapes/sauceboat-helmet-shaped-ewer-creamer/"
+    },
+    {
+      "id": "SHAPE-15",
+      "slug": "soup-tureen",
+      "name_en": "Soup Tureen",
+      "name_zh": "汤盆（盖碗/汤锅）",
+      "usage": "Large soup tureens forming the centerpiece of European dining services.",
+      "size_notes": "Produced in a wide array of forms—including oval, canted-rectangular, hexagonal, lobed, and chrysanthemum-moulded shapes—almost always fitted with a cover and frequently accompanied by a matching stand.",
+      "reference_url": "https://porcelaincode.com/shapes/soup-tureen/"
+    },
+    {
+      "id": "SHAPE-16",
+      "slug": "milk-jug-creamer-handled-pedestal-sauce-cup",
+      "name_en": "Milk Jug / Creamer & Handled Pedestal Sauce Cup",
+      "name_zh": "奶杯与高脚带柄汁料杯",
+      "usage": "Vessels for serving milk, cream, or sauces at the Western table; first appearing in the late Ming dynasty and flourishing throughout the Qing dynasty.",
+      "size_notes": "Milk and cream jugs come in various sizes, including cylindrical or waisted cylindrical forms with a pinched spout and handle, as well as footed helmet-shaped jugs with undulating rims, occasionally accompanied by matching stands.",
+      "reference_url": "https://porcelaincode.com/shapes/milk-jug-creamer-handled-pedestal-sauce-cup/"
+    },
+    {
+      "id": "SHAPE-17",
+      "slug": "conical-covered-ewer-flagon",
+      "name_en": "Conical Covered Ewer / Flagon",
+      "name_zh": "西式锥形执壶 / 大口水罐",
+      "usage": "A pouring vessel for serving wine or water.",
+      "size_notes": "Conical in form, tapering from a wide base to a narrow top, surmounted by a cover and fitted with a single loop handle.",
+      "reference_url": "https://porcelaincode.com/shapes/conical-covered-ewer-flagon/"
+    },
+    {
+      "id": "SHAPE-18",
+      "slug": "zoomorphic-tureens-vessels-goose-duck-fish",
+      "name_en": "Zoomorphic Tureens & Vessels (Goose, Duck, Fish)",
+      "name_zh": "动物形器皿（鹅、鸭、鱼形汤盆或盛器）",
+      "usage": "Western dining table centerpieces and soup tureens custom-made after European ceramic or metalwork prototypes.",
+      "size_notes": "Naturalistically modeled in zoomorphic forms such as geese, ducks, or fish, constructed in two parts with the upper half serving as the cover and the lower half as the receptacle.",
+      "reference_url": "https://porcelaincode.com/shapes/zoomorphic-tureens-vessels-goose-duck-fish/"
+    },
+    {
+      "id": "SHAPE-19",
+      "slug": "coffeepot-beer-mug-tankard-hot-drink-cup-mustard-pot",
+      "name_en": "Coffeepot, Beer Mug / Tankard, Hot Drink Cup & Mustard Pot",
+      "name_zh": "咖啡壶、啤酒杯、热饮料杯与芥末罐",
+      "usage": "Bespoke domestic porcelain tailored to European habits of drinking coffee and beer, as well as dining table vessels for serving mustard.",
+      "size_notes": "Designed with handles; coffee and tea services were frequently exported en suite, while large Western dinner services could comprise up to 250 pieces.",
+      "reference_url": "https://porcelaincode.com/shapes/coffeepot-beer-mug-tankard-hot-drink-cup-mustard-pot/"
+    },
+    {
+      "id": "SHAPE-20",
+      "slug": "mantelpiece-garniture-double-necked-vase",
+      "name_en": "Mantelpiece Garniture & Double-Necked Vase",
+      "name_zh": "壁炉外层装饰（壁炉五供/组瓶）与双口瓶",
+      "usage": "Decorative porcelain garnitures designed for European mantelpieces or cabinet tops (documented in a 1698 French cargo manifest), alongside European-style double-necked vases (such as tulip vases).",
+      "size_notes": "Garnitures typically comprise matched sets combining multiple baluster jars and covers (jiangjunguan) with beaker vases (huagu).",
+      "reference_url": "https://porcelaincode.com/shapes/mantelpiece-garniture-double-necked-vase/"
+    },
+    {
+      "id": "SHAPE-21",
+      "slug": "elephant-form-elephant-spouted-kendi",
+      "name_en": "Elephant-Form / Elephant-Spouted Kendi",
+      "name_zh": "象首军持",
+      "usage": "Pouring and drinking vessels (kendi) exported to Southeast Asia, South Asia, and Europe.",
+      "size_notes": "A characteristic form from the late Ming to early Qing dynasties, featuring a spout molded in the shape of an elephant's head.",
+      "reference_url": "https://porcelaincode.com/shapes/elephant-form-elephant-spouted-kendi/"
+    },
+    {
+      "id": "SHAPE-22",
+      "slug": "western-form-wares-yangqi",
+      "name_en": "Western-Form Wares (Yangqi)",
+      "name_zh": "洋器（西洋定制器型统称）",
+      "usage": "A collective term for bespoke export forms tailored to Western dining and domestic needs; European merchants typically supplied physical prototypes or design drawings to compradors at the Thirteen Factories (Shisanhang) in Canton every August or September to be sent to Jingdezhen for reproduction.",
+      "size_notes": "Specific dimensions are not recorded in the original text, as pieces were strictly produced to order after client-supplied prototypes and drawings (such as the 33 designs across seven original 1758 Dutch East India Company [VOC] pattern sheets preserved in the Kunstmuseum Den Haag).",
+      "reference_url": "https://porcelaincode.com/shapes/western-form-wares-yangqi/"
+    }
+  ]
+}

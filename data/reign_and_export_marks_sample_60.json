@@ -1,0 +1,609 @@
+{
+  "source": "PorcelainCode.com",
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "record_count": 60,
+  "interactive_portal": "https://porcelaincode.com",
+  "records": [
+    {
+      "id": "SAMPLE-001",
+      "category": "imperial_reign_mark",
+      "mark_zh": "景德年制",
+      "era_zh": "北宋景德",
+      "era_en": "Northern Song, Jingde Period (1004–1007)",
+      "script_style": "Textually recorded mark",
+      "apocryphal_note": "According to historical texts, the practice at Jingdezhen of inscribing imperial wares with the emperor's reign title began during the Jingde period (1004–1007) of Emperor Zhenzong of the Northern Song dynasty. However, no authentic Song-dynasty official Jingd",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-002",
+      "category": "imperial_reign_mark",
+      "mark_zh": "至道元年",
+      "era_zh": "北宋至道元年",
+      "era_en": "Northern Song, 1st Year of Zhidao (995)",
+      "script_style": "Incised mark",
+      "apocryphal_note": "Authentic Song-dynasty Ding ware documentary incised inscription.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-003",
+      "category": "imperial_reign_mark",
+      "mark_zh": "明道元年",
+      "era_zh": "北宋明道元年",
+      "era_en": "Northern Song, 1st Year of Mingdao (1032)",
+      "script_style": "Inscribed signature mark",
+      "apocryphal_note": "Authentic dated Song-dynasty painted porcelain.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-004",
+      "category": "imperial_reign_mark",
+      "mark_zh": "治平款",
+      "era_zh": "北宋治平",
+      "era_en": "Northern Song, Zhiping Period (1064–1067)",
+      "script_style": "Song-dynasty dated mark",
+      "apocryphal_note": "Authentication requires a comprehensive evaluation combining Song body, glaze, and incised or carved characteristics.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-005",
+      "category": "imperial_reign_mark",
+      "mark_zh": "至正十一年七月二十九日河东陈家翔造",
+      "era_zh": "元至正十一年",
+      "era_en": "Yuan, 11th Year of Zhizheng (1351)",
+      "script_style": "Folk-kiln inscription in standard-running script (kaixingshu)",
+      "apocryphal_note": "Standard dated benchmark mark for Yuan-dynasty Cizhou folk-kiln ware.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-006",
+      "category": "imperial_reign_mark",
+      "mark_zh": "信州路玉山县顺城乡德教里荆塘社，奉献弟子张文进喜舍香炉花瓶一副，祈保合家清吉、子女平安。至正十一年四月良辰谨记，星源殿胡净一元帅打供",
+      "era_zh": "元至正十一年",
+      "era_en": "Yuan, 11th Year of Zhizheng (1351)",
+      "script_style": "Underglaze-blue standard script (kaishu) dedicatory inscription",
+      "apocryphal_note": "The definitive 'Zhizheng-type' Yuan blue-and-white benchmark vessels (discovered by R. L. Hobson in 1929 and used by Dr. John Alexander Pope in the 1950s to establish the chronological framework for Yuan blue-and-white porcelain).",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-007",
+      "category": "imperial_reign_mark",
+      "mark_zh": "至正年制",
+      "era_zh": "元至正（明嘉靖至万历仿）",
+      "era_en": "Yuan Zhizheng Mark (Ming Jiajing–Wanli Apocryphal)",
+      "script_style": "Standard script (kaishu)",
+      "apocryphal_note": "In reality, an apocryphal mark dating from the Jiajing to Wanli periods of the Ming dynasty; no such official reign marks existed during the Yuan dynasty.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-008",
+      "category": "imperial_reign_mark",
+      "mark_zh": "天顺年造",
+      "era_zh": "元天顺 / 明天顺（时代存争议）",
+      "era_en": "Yuan Tianshun (1328) or Ming Tianshun (1457–1464)",
+      "script_style": "Impressed mark",
+      "apocryphal_note": "The sole known porcelain bearing a 'Tianshun' dated mark. Scholarly opinion is divided into two views: one holds that, owing to the impressed 'Shufu' mark on the cavetto, it was commissioned by the Privy Council (Shumiyuan) at the Jingdezhen imperial clay kiln",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-009",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明洪武年制",
+      "era_zh": "明洪武",
+      "era_en": "Ming, Hongwu Period (1368–1398)",
+      "script_style": "Apocryphal mark in standard script (kaishu)",
+      "apocryphal_note": "Chapter 194 of the Collected Statutes of the Ming Dynasty (Da Ming Huidian) records that regulations for firing court ritual and utilitarian vessels were established in the 26th year of Hongwu (1393), and Hongwu imperial porcelain shards were excavated from th",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-010",
+      "category": "imperial_reign_mark",
+      "mark_zh": "永乐年制",
+      "era_zh": "明永乐",
+      "era_en": "Ming, Yongle Period (1403–1424)",
+      "script_style": "Seal script (zhuanshu: painted in underglaze blue, incised, or impressed anhua 'secret' marks)",
+      "apocryphal_note": "Later imitations of Yongle marks exhibit stiff brushwork with sharp, angular turns: (1) Ming Wanli apocryphal marks: semi-running, semi-seal script, rustic and naive, occasionally rendering the character 'nian' to resemble 'ji' (season), enclosed by a chain-li",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-011",
+      "category": "imperial_reign_mark",
+      "mark_zh": "永乐元年 / 永乐四年",
+      "era_zh": "明永乐",
+      "era_en": "Ming, Yongle Period (1403 / 1406)",
+      "script_style": "Underglaze-red standard script (kaishu)",
+      "apocryphal_note": "Standard dated imperial benchmark mark excavated from the Jingdezhen Imperial Kiln Factory site.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-012",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明宣德年制 / 宣德年制",
+      "era_zh": "明宣德",
+      "era_en": "Ming, Xuande Period (1426–1435)",
+      "script_style": "Predominantly standard script (kaishu), exceedingly rare in seal script (zhuanshu)",
+      "apocryphal_note": "Authentic marks appear to be by a single hand, influenced by the calligraphic style of Shen Du—elegant, dignified, robust, and vigorous. Following archaic Han-stele orthography, the character 'de' omits the horizontal stroke above the 'heart' (xin) element on ",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-013",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明成化年制 / 大明成化年造",
+      "era_zh": "明成化",
+      "era_en": "Ming, Chenghua Period (1465–1487)",
+      "script_style": "Standard script (kaishu)",
+      "apocryphal_note": "Authentic imperial marks appear to come from a single hand, embodying 'bone within flesh' and strength within softness; the cobalt seems veiled by floating mist around its edges, revealing cloud-like haziness and pearl-like bubbles under strong magnification. ",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-014",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明弘治年制 / 弘治年制 / 弘治年造",
+      "era_zh": "明弘治",
+      "era_en": "Ming, Hongzhi Period (1488–1505)",
+      "script_style": "Imperial wares mostly standard script (kaishu), rarely seal script (zhuanshu); folk wares standard script",
+      "apocryphal_note": "Imperial standard script is neat, graceful, slender, and gentle: 'Da' has a short horizontal stroke and an elongated form; 'Hong' has a large left bow (gong) and small right element (si); in 'Zhi', the three-dot water radical sits lower than the 'tai' componen",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-015",
+      "category": "imperial_reign_mark",
+      "mark_zh": "正德年制 / 大明正德年制 / 正德年造",
+      "era_zh": "明正德",
+      "era_en": "Ming, Zhengde Period (1506–1521)",
+      "script_style": "Standard script (kaishu: underglaze blue, overglaze iron-red, incised)",
+      "apocryphal_note": "Imperial orthographic traits: 'Da' has a slightly short horizontal stroke and evenly spread legs; in 'Ming', the 'sun' (ri) sits slightly lower than the 'moon' (yue) rather than aligning at the top; in 'Zheng', the top horizontal stroke is short, the bottom st",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-016",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明嘉靖年制 / 大明嘉靖年造",
+      "era_zh": "明嘉靖",
+      "era_en": "Ming, Jiajing Period (1522–1566)",
+      "script_style": "Standard script (kaishu; seal script unrecorded)",
+      "apocryphal_note": "Imperial marks exhibit vigorous brushwork with thick strokes and rich pigment, balancing strength with suppleness: 'Da' spreads wide at the base with pronounced brush pauses on the sweeping strokes; in 'Ming', the left sweep of the 'moon' element curves distin",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-017",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明隆庆年造 / 大明隆庆年制 / 隆庆年造",
+      "era_zh": "明隆庆",
+      "era_en": "Ming, Longqing Period (1567–1572)",
+      "script_style": "Standard script (kaishu)",
+      "apocryphal_note": "Imperial brushstrokes are upright, sharp, and powerfully modulated; the lower right component of 'Long' displays three specific orthographic variations (resembling variants of 'zheng' or 'sheng'). Folk-kiln script follows its own distinct idiom, sometimes rend",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-018",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明万历年制 / 万历年造 / 大明万历年造",
+      "era_zh": "明万历",
+      "era_en": "Ming, Wanli Period (1573–1620)",
+      "script_style": "Imperial wares in standard script (kaishu, occasionally paired with auspicious phrases in seal script); folk wares mostly running script with cursive elements",
+      "apocryphal_note": "Imperial calligraphy is dignified, lean, and sinewy, with light horizontal strokes and heavy verticals that impart a somewhat stiff, formal air: 'Da' has powerfully modulated sweeping strokes; the grass radical atop 'Wan' is written in either a 'li'-shaped or ",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-019",
+      "category": "imperial_reign_mark",
+      "mark_zh": "天启年制 / 大明天启年造",
+      "era_zh": "明天启",
+      "era_en": "Ming, Tianqi Period (1621–1627)",
+      "script_style": "Semi-running, semi-standard script",
+      "apocryphal_note": "The script reflects lingering stylistic echoes of Jiajing and Wanli folk-kiln marks.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-020",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明崇祯年制",
+      "era_zh": "明崇祯",
+      "era_en": "Ming, Chongzhen Period (1628–1644)",
+      "script_style": "Standard-running script (kaixingshu)",
+      "apocryphal_note": "The calligraphy, particularly the character 'Nian', continues mid-Ming conventions.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-021",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大清顺治年制 / 顺治年制",
+      "era_zh": "清顺治",
+      "era_en": "Qing, Shunzhi Period (1644–1661)",
+      "script_style": "Underglaze-blue standard script (kaishu)",
+      "apocryphal_note": "According to the Jingdezhen Taolu, attempts to fire dragon cisterns in the 11th year of Shunzhi (1654) and balustrade plaques in the 16th year (1659) both failed, prompting Provincial Governor Zhang Chaolin to petition for a halt in the 17th year (1660); extan",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-022",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大清康熙年制 / 康熙御制",
+      "era_zh": "清康熙",
+      "era_en": "Qing, Kangxi Period (1662–1722)",
+      "script_style": "95% standard script (kaishu), 5% seal script (zhuanshu; executed in underglaze blue, overglaze enamel, impressed, or incised)",
+      "apocryphal_note": "Imperial porcelain production formally resumed at the Imperial Kiln Factory in the 19th year of Kangxi (1680). Underglaze-blue marks are pure, brilliant, and deeply sunken beneath the glaze as though written directly into the body; early-period strokes are thi",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-023",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大清雍正年制 / 雍正年制 / 雍正御制",
+      "era_zh": "清雍正",
+      "era_en": "Qing, Yongzheng Period (1723–1735)",
+      "script_style": "Both standard script (kaishu) and seal script (zhuanshu; executed in underglaze blue, raised enamel, incised, or impressed)",
+      "apocryphal_note": "Imperial marks were written by dedicated calligraphers, resulting in highly consistent script; folk marks and later imitations of Yongzheng marks are also documented in Compendium, pp. 67–74.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-024",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大清乾隆年制 / 乾隆年制",
+      "era_zh": "清乾隆",
+      "era_en": "Qing, Qianlong Period (1736–1795)",
+      "script_style": "Both standard script (kaishu) and seal script (zhuanshu), predominantly seal script (executed in underglaze blue, iron-red, or blue enamel)",
+      "apocryphal_note": "Spanning sixty years of massive output, mark writing passed through numerous hands, producing myriad seal-script variations that remain graceful and neat; underglaze blue is deep in tone, while blue-enamel marks are fresh and pleasing to the eye. Copies of Qia",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-025",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大清嘉庆年制 / 嘉庆年制",
+      "era_zh": "清嘉庆",
+      "era_en": "Qing, Jiaqing Period (1796–1820)",
+      "script_style": "Imperial wares predominantly seal script (zhuanshu) with few standard script (kaishu); folk wares use both (executed in underglaze blue, incised, iron-red, or gilt)",
+      "apocryphal_note": "Care should be taken to distinguish unbordered, regular Jiaqing imperial seal marks from square-framed folk-kiln marks.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-026",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大清道光年制 / 道光年制",
+      "era_zh": "清道光",
+      "era_en": "Qing, Daoguang Period (1821–1850)",
+      "script_style": "Predominantly seal script (zhuanshu; executed in underglaze blue, incised, or gilt on iron-red ground)",
+      "apocryphal_note": "Folk-kiln seal-script marks are generally loose and irregular.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-027",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大清咸丰年制",
+      "era_zh": "清咸丰",
+      "era_en": "Qing, Xianfeng Period (1851–1861)",
+      "script_style": "Predominantly standard script (kaishu), occasionally seal script (zhuanshu; executed in underglaze blue, iron-red, incised, or gilt)",
+      "apocryphal_note": "Authentic Xianfeng imperial wares survive in small numbers and have been frequently imitated in later periods.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-028",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大清同治年制 / 同治年制",
+      "era_zh": "清同治",
+      "era_en": "Qing, Tongzhi Period (1862–1874)",
+      "script_style": "Predominantly standard script (kaishu); monochrome glazes mostly incised",
+      "apocryphal_note": "Distinguish carefully from weak, slippery, generic reign marks produced across the Tongzhi and Guangxu periods.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-029",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大清光绪年制 / 光绪年制",
+      "era_zh": "清光绪",
+      "era_en": "Qing, Guangxu Period (1875–1908)",
+      "script_style": "Imperial wares use both standard (kaishu) and seal script (zhuanshu), with standard script more common; teadust and other monochrome glazes use incised marks",
+      "apocryphal_note": "Guangxu-period copies of Kangxi and Qianlong marks are extremely common; authentication requires close scrutiny of body, glaze, and the characteristic elongated calligraphy.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-030",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大清宣统年制",
+      "era_zh": "清宣统",
+      "era_en": "Qing, Xuantong Period (1909–1911)",
+      "script_style": "Standard script (kaishu; predominantly underglaze blue, also iron-red and sepia/black enamel)",
+      "apocryphal_note": "The Xuantong reign lasted only three years; authentic imperial marks are graceful, neat, and well-proportioned.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-031",
+      "category": "imperial_reign_mark",
+      "mark_zh": "弘治丙辰款",
+      "era_zh": "明弘治九年（干支款）",
+      "era_en": "Ming, Bingchen Year of Hongzhi (1496)",
+      "script_style": "Cyclical date mark (ganzhi)",
+      "apocryphal_note": "A rare early Ming example of a cyclical date mark.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-032",
+      "category": "imperial_reign_mark",
+      "mark_zh": "嘉靖辛酉款",
+      "era_zh": "明嘉靖四十年（干支款）",
+      "era_en": "Ming, Xinyou Year of Jiajing (1561)",
+      "script_style": "Cyclical date mark (ganzhi)",
+      "apocryphal_note": "Standard example of a Ming Jiajing cyclical date mark.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-033",
+      "category": "imperial_reign_mark",
+      "mark_zh": "康熙丙午款 / 康熙丁未款 / 康熙丙戌款",
+      "era_zh": "清康熙干支款（1666 / 1667 / 1706）",
+      "era_en": "Qing, Kangxi Cyclical Marks: Bingwu (1666), Dingwei (1667), Bingxu (1706)",
+      "script_style": "Cyclical date mark (ganzhi)",
+      "apocryphal_note": "Often associated with the Kangxi decree prohibiting the inscription of the imperial reign title, or with literati-commissioned wares.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-034",
+      "category": "imperial_reign_mark",
+      "mark_zh": "雍正乙巳款",
+      "era_zh": "清雍正三年（干支款）",
+      "era_en": "Qing, Yisi Year of Yongzheng (1725)",
+      "script_style": "Cyclical date mark (ganzhi)",
+      "apocryphal_note": "Early Yongzheng cyclical date mark.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-035",
+      "category": "imperial_reign_mark",
+      "mark_zh": "乾隆丙午款 / 乾隆甲子款",
+      "era_zh": "清乾隆干支款",
+      "era_en": "Qing, Qianlong Cyclical Marks: Bingwu (1786), Jiazi (1744)",
+      "script_style": "Cyclical date mark (ganzhi)",
+      "apocryphal_note": "Qianlong period cyclical date mark.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-036",
+      "category": "imperial_reign_mark",
+      "mark_zh": "道光丙申款 / 咸丰壬子款",
+      "era_zh": "晚清道光、咸丰干支款",
+      "era_en": "Late Qing Cyclical Marks: Daoguang Bingshen (1836), Xianfeng Renzi (1852)",
+      "script_style": "Cyclical date mark (ganzhi)",
+      "apocryphal_note": "Late Qing cyclical marks are commonly seen as base marks or within inscriptions on painted porcelain.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-037",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明年造 / 大明年制",
+      "era_zh": "明天顺末年至万历（泛国号款）",
+      "era_en": "Ming Dynasty Generic Mark: Tianshun–Chenghua, Hongzhi, Jiajing, Wanli",
+      "script_style": "Regular script (kaishu)",
+      "apocryphal_note": "Specific Ming reign attribution must be determined by the spacing of the characters, the form of the enclosing circles or squares, and the characteristics of the body and foot.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-038",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大清年制",
+      "era_zh": "清康熙、同治至光绪（泛国号款）",
+      "era_en": "Qing Dynasty Generic Mark: Kangxi, Tongzhi–Guangxu",
+      "script_style": "Regular script (kaishu)",
+      "apocryphal_note": "Appeared during two distinct periods: (1) Became popular after 1677 (16th year of Kangxi) when Fuliang County Magistrate Zhang Qizhong prohibited inscribing the Kangxi reign title, characterized by vigorous and bold calligraphy; (2) According to the original t",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-039",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明洪武年制",
+      "era_zh": "明万历 (1573-1619年)",
+      "era_en": "Ming Dynasty, Wanli Period (1573-1619)",
+      "script_style": "",
+      "apocryphal_note": "Wanli apocryphal Hongwu mark (1573-1619).",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-040",
+      "category": "imperial_reign_mark",
+      "mark_zh": "永乐元年",
+      "era_zh": "明永乐元年 (1403年)",
+      "era_en": "Ming Dynasty, 1st Year of Yongle (1403)",
+      "script_style": "",
+      "apocryphal_note": "Authentic Yongle imperial dated mark of the period (1403).",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-041",
+      "category": "imperial_reign_mark",
+      "mark_zh": "永乐肆年",
+      "era_zh": "明永乐四年 (1406年)",
+      "era_en": "Ming Dynasty, 4th Year of Yongle (1406)",
+      "script_style": "",
+      "apocryphal_note": "Authentic Yongle imperial dated mark of the period (1406).",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-042",
+      "category": "imperial_reign_mark",
+      "mark_zh": "永乐年制",
+      "era_zh": "明永乐 (1403-1424年)",
+      "era_en": "Ming Dynasty, Yongle Period (1403-1424)",
+      "script_style": "Predominantly seal script (zhuanshu)",
+      "apocryphal_note": "Authentic Yongle imperial mark of the period; frequently imitated in later reigns, including Wanli apocryphal marks (Imitation Yongle Marks, Figs. 1, 3, 4, 5; 1573-1619), Tianqi apocryphal marks (Imitation Yongle Marks, Figs. 2, 6, 8; 1621-1627), and Kangxi ap",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-043",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明永乐年制",
+      "era_zh": "清雍正 (1723-1735年)",
+      "era_en": "Qing Dynasty, Yongzheng Period (1723-1735)",
+      "script_style": "",
+      "apocryphal_note": "Yongzheng apocryphal Yongle mark (1723-1735); note that authentic Yongle imperial wares only bear four-character marks, whereas six-character 'Da Ming Yongle Nian Zhi' marks are invariably later imitations.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-044",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明宣德年制",
+      "era_zh": "明宣德 (1426-1435年)",
+      "era_en": "Ming Dynasty, Xuande Period (1426-1435, text prints 1426-1436)",
+      "script_style": "Predominantly regular script (kaishu)",
+      "apocryphal_note": "Authentic Xuande imperial mark of the period; extensively imitated in later reigns: Jiajing apocryphal marks (Imitation Xuande Marks, Fig. 2 in the Palace Museum, Beijing, and Figs. 3, 5, 11, 12; 1522-1566), Longqing-Wanli apocryphal marks (Fig. 6; 1567-1619),",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-045",
+      "category": "imperial_reign_mark",
+      "mark_zh": "宣德年制",
+      "era_zh": "明宣德 (1426-1435年)",
+      "era_en": "Ming Dynasty, Xuande Period (1426-1435)",
+      "script_style": "",
+      "apocryphal_note": "Authentic four-character Xuande imperial mark of the period; later imitations include Jiajing apocryphal marks (Imitation Xuande Marks, Fig. 4; 1522-1566), Wanli apocryphal marks (Figs. 8-10, 15, 19, 20, Fig. 24 in the Fengcheng Museum, Jiangxi, and Fig. 25; 1",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-046",
+      "category": "imperial_reign_mark",
+      "mark_zh": "宣德年造",
+      "era_zh": "明嘉靖-万历 (1522-1619年)",
+      "era_en": "Ming Dynasty, Jiajing to Wanli Period (1522-1619)",
+      "script_style": "",
+      "apocryphal_note": "Mid-to-late Ming non-imperial (minyao) apocryphal Xuande mark; marks ending in 'Zao' (Made) are commonly seen on Jiajing and Wanli imitations.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-047",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明宣德年造",
+      "era_zh": "明万历 (1573-1619年)",
+      "era_en": "Ming Dynasty, Wanli Period (1573-1619)",
+      "script_style": "",
+      "apocryphal_note": "Wanli apocryphal Xuande mark (1573-1619).",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-048",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明成化年制",
+      "era_zh": "明成化 (1465-1487年)",
+      "era_en": "Ming Dynasty, Chenghua Period (1465-1487)",
+      "script_style": "Regular script (kaishu)",
+      "apocryphal_note": "Authentic Chenghua imperial and non-imperial (minyao) marks of the period; prolifically imitated across subsequent reigns: Jiajing imitations (Imitation Chenghua Marks, Figs. 3-5; 1522-1566), Wanli imitations (Figs. 6, 11, 12; 1573-1619), Tianqi imitations (Fi",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-049",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大明成化年造",
+      "era_zh": "明成化 (1465-1487年)",
+      "era_en": "Ming Dynasty, Chenghua Period (1465-1487)",
+      "script_style": "",
+      "apocryphal_note": "Authentic Chenghua non-imperial (minyao) mark of the period; later apocryphal versions include Wanli imitations (Imitation Chenghua Marks, Fig. 9) and Tianqi-Chongzhen imitations (Figs. 13, 20; 1621-1644).",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-050",
+      "category": "imperial_reign_mark",
+      "mark_zh": "成化年制",
+      "era_zh": "明嘉靖至清乾隆 (1522-1795年)",
+      "era_en": "Ming Jiajing to Qing Qianlong Period (1522-1795)",
+      "script_style": "Regular (kaishu) or seal script (zhuanshu)",
+      "apocryphal_note": "Four-character 'Chenghua Nian Zhi' marks are invariably apocryphal marks of later periods (no four-character reign marks exist on authentic Chenghua imperial wares).",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-051",
+      "category": "imperial_reign_mark",
+      "mark_zh": "成化年造",
+      "era_zh": "明嘉靖至民国 (1522-1948年)",
+      "era_en": "Ming Jiajing to Republic of China Period (1522-1948)",
+      "script_style": "",
+      "apocryphal_note": "Later non-imperial (minyao) apocryphal Chenghua mark.",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-052",
+      "category": "imperial_reign_mark",
+      "mark_zh": "成化",
+      "era_zh": "清康熙 (1662-1722年)",
+      "era_en": "Qing Dynasty, Kangxi Period (1662-1722)",
+      "script_style": "",
+      "apocryphal_note": "Kangxi non-imperial (minyao) two-character apocryphal Chenghua mark (1662-1722).",
+      "reference_url": "https://porcelaincode.com/marks/lookup/"
+    },
+    {
+      "id": "SAMPLE-053",
+      "category": "export_tariff_stamp",
+      "mark_zh": "CHINA (English stamp)",
+      "era_zh": "清光绪十七年至民国十年",
+      "era_en": "1891–1921 (US McKinley Tariff Act)",
+      "script_style": "Overglaze red or blue English stamp",
+      "apocryphal_note": "Mandatory 'CHINA' origin mark introduced in 1891 for US imports; precedes the 1921 'MADE IN CHINA' requirement.",
+      "reference_url": "https://porcelaincode.com/marks/red-seal-and-export-marks/"
+    },
+    {
+      "id": "SAMPLE-054",
+      "category": "export_tariff_stamp",
+      "mark_zh": "MADE IN CHINA (English stamp)",
+      "era_zh": "民国十年以后",
+      "era_en": "Post-1921 (US Tariff Amendment)",
+      "script_style": "Overglaze red, green, or black English stamp",
+      "apocryphal_note": "Indicates 20th-century export production from 1921 onward; never period 18th-century imperial.",
+      "reference_url": "https://porcelaincode.com/marks/red-seal-and-export-marks/"
+    },
+    {
+      "id": "SAMPLE-055",
+      "category": "export_tariff_stamp",
+      "mark_zh": "DECORATED IN HONG KONG",
+      "era_zh": "香港彩瓷（1950–1980年代）",
+      "era_en": "1950s–1980s Hong Kong Decorator Ware",
+      "script_style": "Overglaze iron-red or gold English stamp",
+      "apocryphal_note": "Porcelain blanks imported to Hong Kong and hand-decorated for Western department stores during the Cold War trade embargo.",
+      "reference_url": "https://porcelaincode.com/marks/macau-and-hong-kong-export/"
+    },
+    {
+      "id": "SAMPLE-056",
+      "category": "export_tariff_stamp",
+      "mark_zh": "H.F.P. / DECORATED IN MACAU",
+      "era_zh": "澳门彩瓷（1960–1990年代）",
+      "era_en": "1960s–1990s Macau Export Decorator Ware",
+      "script_style": "Overglaze red or black stamp",
+      "apocryphal_note": "Commercial Macau decorator workshops; commonly paired with revival Qianlong seal marks.",
+      "reference_url": "https://porcelaincode.com/marks/macau-and-hong-kong-export/"
+    },
+    {
+      "id": "SAMPLE-057",
+      "category": "symbolic_mark",
+      "mark_zh": "双蓝圈（空心双圈）",
+      "era_zh": "清康熙中期（1677–1683禁款期）",
+      "era_en": "Kangxi Edict Period (1677–1683) Empty Double Blue Ring",
+      "script_style": "Underglaze cobalt concentric rings",
+      "apocryphal_note": "Following the 1677 Jingdezhen magistrate edict forbidding emperor reign titles on everyday wares, kilns substituted empty double rings or auspicious emblems.",
+      "reference_url": "https://porcelaincode.com/marks/blue-circle-double-ring/"
+    },
+    {
+      "id": "SAMPLE-058",
+      "category": "symbolic_mark",
+      "mark_zh": "艾叶款（Artemisia Leaf）",
+      "era_zh": "清康熙",
+      "era_en": "Qing Kangxi (1662–1722) Symbolic Mark",
+      "script_style": "Underglaze blue hand-painted emblem within double ring",
+      "apocryphal_note": "One of the Eight Treasures; frequent on genuine 17th-century Kangxi export blue-and-white, also copied in 19th-century revivals.",
+      "reference_url": "https://porcelaincode.com/marks/blue-circle-double-ring/"
+    },
+    {
+      "id": "SAMPLE-059",
+      "category": "imperial_reign_mark",
+      "mark_zh": "康熙年制（四字楷书）",
+      "era_zh": "清康熙（及光绪大量寄托仿款）",
+      "era_en": "Kangxi 4-Character Mark (High 19th-Century Revival Risk)",
+      "script_style": "Underglaze blue regular script (kaishu)",
+      "apocryphal_note": "Over 90% of estate pieces bearing 4-character Kangxi marks are 1875–1908 Guangxu revivals; verify foot-rim double-channel (niqiu bei / shuangquanzu) and cobalt sheen.",
+      "reference_url": "https://porcelaincode.com/marks/kangxi-4-character-mark/"
+    },
+    {
+      "id": "SAMPLE-060",
+      "category": "imperial_reign_mark",
+      "mark_zh": "大清乾隆年制（红彩篆书）",
+      "era_zh": "清乾隆（及20世纪大量红印仿款）",
+      "era_en": "Qianlong 6-Character Red Seal Mark (High Reproduction Risk)",
+      "script_style": "Overglaze iron-red seal script (zhuanshu)",
+      "apocryphal_note": "Only ~8% of auction lots bearing Qianlong marks are period (1736–1795); check under 10x loupe for flat rubber-stamp ink vs. hand-brushed calligraphic strokes.",
+      "reference_url": "https://porcelaincode.com/marks/qianlong-mark-authentic-vs-fake/"
+    }
+  ]
+}
