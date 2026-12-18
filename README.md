@@ -1,6 +1,7 @@
 # Chinese Porcelain Open Taxonomy (v1.1.0)
 ### Complete 6-Vertical Bilingual Reference Dataset: Marks, Physical Authentication, Export Wares, Vessel Shapes, Motifs/Rebuses & Museum Benchmarks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25368856.svg)](https://doi.org/10.5281/zenodo.25368856)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Portal](https://img.shields.io/badge/Interactive%20Tools-PorcelainCode.com-1B3B6F.svg)](https://porcelaincode.com)
@@ -60,9 +61,10 @@ python scripts/tariff_mark_dater.py "MADE IN CHINA"
   author       = {{PorcelainCode Curatorial Archive}},
   title        = {{Chinese Porcelain Open Taxonomy (v1.1.0): 6-Vertical Bilingual Reference Dataset for Marks, Physical Authentication, Export Wares, Vessel Shapes, Motifs/Rebuses & Museum Benchmarks}},
   year         = 2026,
-  publisher    = {PorcelainCode},
+  publisher    = {Zenodo / PorcelainCode},
   version      = {1.1.0},
-  url          = {https://porcelaincode.com}
+  doi          = {10.5281/zenodo.25368856},
+  url          = {https://doi.org/10.5281/zenodo.25368856}
 }
 ```
 

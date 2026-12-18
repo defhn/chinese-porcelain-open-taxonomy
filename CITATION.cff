@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this open Chinese porcelain taxonomy in your research, cataloging, or project, please cite it as below."
 title: "Chinese Porcelain Open Taxonomy (v1.1.0): 6-Vertical Bilingual Reference Dataset"
 version: 1.1.0
+doi: 10.5281/zenodo.25368856
 date-released: 2026-12-18
 url: "https://porcelaincode.com"
 authors:
